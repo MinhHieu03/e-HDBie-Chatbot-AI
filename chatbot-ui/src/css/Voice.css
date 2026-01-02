@@ -1,0 +1,189 @@
+/* ================= VOICE SCREEN ================= */
+.voice-screen {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* SỬ DỤNG BIẾN CSS TỪ COMPONENT */
+  background-image: var(--background-image-url);
+  background-size: cover; /* Đảm bảo ảnh nền phủ kín */
+  background-position: center; /* Căn giữa ảnh nền */
+  background-repeat: no-repeat;
+
+  font-family: "Segoe UI", sans-serif;
+  color: #333;
+  overflow: hidden;
+}
+
+/* Thêm lớp phủ (overlay) nhẹ lên ảnh nền để tăng độ tương phản và dễ đọc */
+.voice-screen::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.4); /* Lớp phủ trắng mờ 40% */
+  z-index: 0;
+  /* backdrop-filter: blur(2px); */ /* Có thể bỏ nếu không muốn làm mờ */
+}
+
+/* Card trung tâm - Đảm bảo voice-container nằm trên lớp phủ */
+.voice-container {
+  z-index: 1; /* Nổi lên trên lớp phủ */
+  width: 90%;
+  max-width: 650px;
+  background: rgba(255, 255, 255, 0.9); /* Dùng màu trắng mờ cho card */
+  border-radius: 24px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.15);
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  animation: fadeIn 0.5s ease;
+  backdrop-filter: blur(10px); /* Lớp làm mờ cho card để hòa hợp với nền */
+  height: 80vh; /* Điều chỉnh chiều cao cho phù hợp */
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Tiêu đề */
+.voice-header {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.voice-header h2 {
+  font-size: 1.6rem;
+  color: #004aad;
+  font-weight: 700;
+}
+
+.voice-header p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* Khung hội thoại */
+.voice-chat-box {
+  flex-grow: 1;
+  overflow-y: auto;
+  background: rgba(248, 250, 255, 0.8); /* Nền chat box mờ nhẹ */
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: inset 0 0 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Bong bóng chat */
+.voice-bubble {
+  padding: 10px 16px;
+  border-radius: 18px;
+  max-width: 80%;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  animation: popIn 0.25s ease;
+}
+
+@keyframes popIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.voice-bubble.user {
+  background-color: #dfffe0;
+  align-self: flex-end;
+  color: #222;
+}
+
+.voice-bubble.bot {
+  background-color: #e7ebff;
+  align-self: flex-start;
+  color: #222;
+}
+
+.typing {
+  font-style: italic;
+  color: #777;
+}
+
+/* ================== NÚT MICRO & QUAY LẠI ================== */
+.voice-controls {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+}
+
+/* Nút micro tròn đẹp, có hiệu ứng nổi và nhịp đập */
+.mic-btn {
+  background: linear-gradient(145deg, #007bff, #00a6ff);
+  border: none;
+  border-radius: 50%;
+  width: 90px;
+  height: 90px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 40px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  box-shadow: 0 10px 25px rgba(0, 123, 255, 0.35);
+  transition: all 0.25s ease;
+  animation: float 2.8s ease-in-out infinite;
+
+  /* 🌟 Hiệu ứng glow ánh sáng xanh quanh mic */
+  filter: drop-shadow(0 0 12px rgba(0, 162, 255, 0.6))
+          drop-shadow(0 0 24px rgba(0, 162, 255, 0.3))
+          drop-shadow(0 0 36px rgba(0, 162, 255, 0.2));
+}
+
+.mic-btn:hover {
+  transform: scale(1.08);
+  box-shadow: 0 12px 28px rgba(0, 123, 255, 0.4);
+}
+
+.mic-btn.active {
+  background: linear-gradient(135deg, #ff4d4d, #ff0000);
+  animation: pulse 1.2s infinite;
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(255, 59, 59, 0.5); }
+  70% { box-shadow: 0 0 0 20px rgba(255, 59, 59, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(255, 59, 59, 0); }
+}
+
+/* Hiệu ứng lơ lửng nhẹ khi idle */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+/* Nút quay lại cân giữa và đẹp */
+.back-btn {
+  padding: 10px 24px;
+  border: none;
+  background: #004aad;
+  color: white;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 14px rgba(0, 74, 173, 0.2);
+}
+
+.back-btn:hover {
+  background: #003a99;
+  transform: translateY(-2px);
+}

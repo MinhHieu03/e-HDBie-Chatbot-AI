@@ -1,0 +1,38 @@
+{
+  "TP.HCM": [
+    {
+      "ten": "HDBank Nguyễn Đình Chiểu",
+      "dia_chi": "25 Nguyễn Đình Chiểu, Quận 1, TP.HCM",
+      "dien_thoai": "028 3829 1990"
+    },
+    {
+      "ten": "HDBank Tân Bình",
+      "dia_chi": "306 Trường Chinh, Quận Tân Bình, TP.HCM",
+      "dien_thoai": "028 3810 2222"
+    }
+  ],
+  "Hà Nội": [
+    {
+      "ten": "HDBank Hai Bà Trưng",
+      "dia_chi": "204 Hai Bà Trưng, Quận Hoàn Kiếm, Hà Nội",
+      "dien_thoai": "024 3945 6789"
+    },
+    {
+      "ten": "HDBank Cầu Giấy",
+      "dia_chi": "55 Cầu Giấy, Quận Cầu Giấy, Hà Nội",
+      "dien_thoai": "024 3767 5566"
+    }
+  ],
+  "Đà Nẵng": [
+    {
+      "ten": "HDBank Đà Nẵng",
+      "dia_chi": "74–76–78 Chi Lăng, Quận Hải Châu, Đà Nẵng",
+      "dien_thoai": "0236 3822 555"
+    },
+    {
+      "ten": "HDBank Nguyễn Văn Linh",
+      "dia_chi": "255 Nguyễn Văn Linh, Quận Thanh Khê, Đà Nẵng",
+      "dien_thoai": "0236 3651 888"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "lai_suat_tiet_kiem": {
+    "1_tháng": "3.2%",
+    "3_tháng": "3.8%",
+    "6_tháng": "4.8%",
+    "12_tháng": "5.5%",
+    "24_tháng": "5.8%"
+  },
+  "lai_suat_vay": {
+    "tiêu_dùng": "9.5%",
+    "mua_nhà": "8.7%",
+    "mua_xe": "9.2%"
+  },
+  "ghi_chu": "Lãi suất có thể thay đổi tùy thời điểm."
+}

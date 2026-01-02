@@ -1,0 +1,2769 @@
+[
+  {
+    "timestamp": "2025-10-11 11:02:42",
+    "user": "hi",
+    "bot": "Xin chào, rất vui được gặp bạn!"
+  },
+  {
+    "timestamp": "2025-10-11 11:06:59",
+    "user": "hi",
+    "bot": "Xin chào, rất vui được gặp bạn!"
+  },
+  {
+    "timestamp": "2025-10-11 11:07:28",
+    "user": "kiểm tra số dư",
+    "bot": "Số dư hiện tại của bạn chỉ có 1 Jack thôi"
+  },
+  {
+    "timestamp": "2025-10-11 11:08:55",
+    "user": "kiểm tra số dư",
+    "bot": "Số dư hiện tại của bạn chỉ có 1 Jack thôi"
+  },
+  {
+    "timestamp": "2025-10-11 11:15:27",
+    "user": "kiểm tra số dư",
+    "bot": "Số dư hiện tại của bạn chỉ có 1 Jack thôi"
+  },
+  {
+    "timestamp": "2025-10-11 11:22:53",
+    "user": "hi",
+    "bot": "Chào bạn, mình có thể giúp gì?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-10-11 11:23:22",
+    "user": "tôi muốn kiểm tra số dư",
+    "bot": "Số dư hiện tại của bạn chỉ có 1 Jack thôi",
+    "intent": "check_balance"
+  },
+  {
+    "timestamp": "2025-10-11 11:31:34",
+    "user": "xin chào",
+    "bot": "Chào mừng bạn!",
+    "intent": "Default Welcome Intent"
+  },
+  {
+    "timestamp": "2025-10-11 11:31:42",
+    "user": "tôi muốn kiểm tra số dư",
+    "bot": "Số dư hiện tại của bạn chỉ có 1 Jack thôi",
+    "intent": "check_balance"
+  },
+  {
+    "timestamp": "2025-10-11 11:31:47",
+    "user": "hi",
+    "bot": "Xin chào, rất vui được gặp bạn!",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-10-11 11:37:46",
+    "user": "xin chào",
+    "bot": "Chào mừng bạn!",
+    "intent": "Default Welcome Intent"
+  },
+  {
+    "timestamp": "2025-10-11 11:45:14",
+    "user": "hi",
+    "bot": "Xin chào, rất vui được gặp bạn!",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-10-11 11:45:25",
+    "user": "tôi muốn kiểm tra số dư được không",
+    "bot": "Số dư hiện tại của bạn chỉ có 1 Jack thôi",
+    "intent": "check_balance"
+  },
+  {
+    "timestamp": "2025-10-11 11:45:35",
+    "user": "bên mình có chương trình gì mới không",
+    "bot": "Tôi chưa hiểu. Bạn có thể nói lại không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-10-11 11:59:48",
+    "user": "xin chào",
+    "bot": "Chào bạn!",
+    "intent": "Default Welcome Intent"
+  },
+  {
+    "timestamp": "2025-10-12 09:46:39",
+    "user": "hi",
+    "bot": "Chào bạn, mình có thể giúp gì?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-10-12 10:05:19",
+    "user": "hi",
+    "bot": "Cảm ơn bạn đã gửi lời chào \nMình là e-HDBie, trợ lý ảo của HDBank.\nBạn cần mình hỗ trợ về thông tin tài khoản, vay vốn, hay ưu đãi hôm nay ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-10-12 10:05:50",
+    "user": "hi",
+    "bot": "Cảm ơn bạn đã gửi lời chào.\nMình là e-HDBie, trợ lý ảo của HDBank.\nBạn cần mình hỗ trợ về thông tin tài khoản, vay vốn, hay ưu đãi hôm nay ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-10-12 10:07:23",
+    "user": "hôm nay là thứ mấy",
+    "bot": "Tôi chưa nghe rõ những gì bạn nói. Bạn có thể nhắc lại không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-10-12 10:09:39",
+    "user": "thứ mấy",
+    "bot": "Xin lỗi, thông tin mà bạn cần tìm kiếm nằm ngoài khả năng hỗ trợ của mình. Bạn có muốn mình tư vấn về vấn đề khác không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-10-12 10:23:22",
+    "user": "hôm nay là thứ mấy",
+    "bot": "Hôm nay là ChuÌ‰ NhÃ¢Ì£t, ngày 12/10/2025, và bây giờ là 10:23.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-12 10:27:15",
+    "user": "hi",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-10-12 10:27:22",
+    "user": "nay thứ mấy",
+    "bot": "Hôm nay là Chủ Nhật, ngày 12/10/2025, và bây giờ là 10:27.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-12 10:27:56",
+    "user": "nay thứ mấy",
+    "bot": "Hôm nay là Chủ Nhật, ngày 12/10/2025, và bây giờ là 10:27. Bạn muốn mình hỗ trợ gì ạ?",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-12 10:44:07",
+    "user": "nay có khuyến mại gì không",
+    "bot": "",
+    "intent": "promotion_update"
+  },
+  {
+    "timestamp": "2025-10-12 10:53:36",
+    "user": "nay thứ mấy",
+    "bot": "Hôm nay là Chủ Nhật, ngày 12/10/2025, và bây giờ là 10:53. Nhân tiện, bạn có muốn xem ưu đãi hôm nay của HDBank không?",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-12 10:54:17",
+    "user": "ok",
+    "bot": "Xin lỗi, thông tin mà bạn cần tìm kiếm nằm ngoài khả năng hỗ trợ của mình. Bạn có muốn mình tư vấn về vấn đề khác không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-10-13 20:20:58",
+    "user": "hi",
+    "bot": "Cảm ơn bạn đã gửi lời chào.\nMình là e-HDBie, trợ lý ảo của HDBank.\nBạn cần mình hỗ trợ về thông tin tài khoản, vay vốn, hay ưu đãi hôm nay ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-10-13 20:46:48",
+    "user": "hi",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-10-13 20:47:23",
+    "user": "hôm nay là thứ mấy",
+    "bot": "Hôm nay là Thứ Hai, ngày 13/10/2025, và bây giờ là 20:47. Nhân tiện, bạn có muốn xem ưu đãi hôm nay của HDBank không?",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-13 20:47:41",
+    "user": "kiểm tra số dư",
+    "bot": "Số dư hiện tại của bạn chỉ có 1 Jack thôi",
+    "intent": "check_balance"
+  },
+  {
+    "timestamp": "2025-10-13 20:47:55",
+    "user": "hi",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-10-13 20:48:13",
+    "user": "thứ mấy",
+    "bot": "Hôm nay là Thứ Hai, ngày 13/10/2025, và bây giờ là 20:48. Nhân tiện, bạn có muốn xem ưu đãi hôm nay của HDBank không?",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-13 20:49:05",
+    "user": "hi",
+    "bot": "e-HDBie rất vui khi nhận được lời chào từ bạn.\nMình có thể hỗ trợ bạn tra cứu thông tin, tư vấn sản phẩm hoặc giải đáp thắc mắc về dịch vụ HDBank.\nBạn đang quan tâm đến nội dung nào để mình hỗ trợ ngay nhé?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-10-13 20:49:11",
+    "user": "hôm nay là thứ mấy",
+    "bot": "Hôm nay là Thứ Hai, ngày 13/10/2025, và bây giờ là 20:49. Nhân tiện, bạn có muốn xem ưu đãi hôm nay của HDBank không?",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-13 20:49:17",
+    "user": "thứ mấy rồi",
+    "bot": "Hôm nay là Thứ Hai, ngày 13/10/2025, và bây giờ là 20:49. Nhân tiện, bạn có muốn xem ưu đãi hôm nay của HDBank không?",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-13 20:53:20",
+    "user": "xin chào",
+    "bot": "Chúc bạn ngày mới tốt lành!",
+    "intent": "Default Welcome Intent"
+  },
+  {
+    "timestamp": "2025-10-13 20:53:29",
+    "user": "hôm nay là thứ mấy",
+    "bot": "Hôm nay là Thứ Hai, ngày 13/10/2025, và bây giờ là 20:53. Nhân tiện, bạn có muốn xem ưu đãi hôm nay của HDBank không?",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-13 20:54:01",
+    "user": "hi",
+    "bot": "e-HDBie rất vui khi nhận được lời chào từ bạn.\nMình có thể hỗ trợ bạn tra cứu thông tin, tư vấn sản phẩm hoặc giải đáp thắc mắc về dịch vụ HDBank.\nBạn đang quan tâm đến nội dung nào để mình hỗ trợ ngay nhé?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-10-13 20:57:35",
+    "user": "hi",
+    "bot": "Cảm ơn bạn đã gửi lời chào.\nMình là e-HDBie, trợ lý ảo của HDBank.\nBạn cần mình hỗ trợ về thông tin tài khoản, vay vốn, hay ưu đãi hôm nay ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-10-13 20:57:41",
+    "user": "hôm nay là thứ mấy",
+    "bot": "Hôm nay là Thứ Hai, ngày 13/10/2025, và bây giờ là 20:57. Nhân tiện, bạn có muốn xem ưu đãi hôm nay của HDBank không?",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-13 20:57:53",
+    "user": "hôm nay có ưu đãi gì",
+    "bot": "Hôm nay là Thứ Hai, ngày 13/10/2025, và bây giờ là 20:57. Nhân tiện, bạn có muốn xem ưu đãi hôm nay của HDBank không?",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-13 20:58:02",
+    "user": "chương trình gì",
+    "bot": "",
+    "intent": "promotion_update"
+  },
+  {
+    "timestamp": "2025-10-13 21:07:55",
+    "user": "xin chào",
+    "bot": "Chào mừng bạn!",
+    "intent": "Default Welcome Intent"
+  },
+  {
+    "timestamp": "2025-10-13 21:07:59",
+    "user": "hi",
+    "bot": "e-HDBie rất vui khi nhận được lời chào từ bạn.\nMình có thể hỗ trợ bạn tra cứu thông tin, tư vấn sản phẩm hoặc giải đáp thắc mắc về dịch vụ HDBank.\nBạn đang quan tâm đến nội dung nào để mình hỗ trợ ngay nhé?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-10-13 21:08:07",
+    "user": "tôi cần hỗ trợ",
+    "bot": "Xin lỗi, thông tin mà bạn cần tìm kiếm nằm ngoài khả năng hỗ trợ của mình. Bạn có muốn mình tư vấn về vấn đề khác không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-10-13 21:08:36",
+    "user": "kiểm tra số dư",
+    "bot": "Số dư hiện tại của bạn chỉ có 1 Jack thôi",
+    "intent": "check_balance"
+  },
+  {
+    "timestamp": "2025-10-13 21:08:59",
+    "user": "nay là thứ mấy",
+    "bot": "Hôm nay là Thứ Hai, ngày 13/10/2025, và bây giờ là 21:08. Nhân tiện, bạn có muốn xem ưu đãi hôm nay của HDBank không?",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-13 22:15:28",
+    "user": "xin chào",
+    "bot": "Chào bạn!",
+    "intent": "Default Welcome Intent"
+  },
+  {
+    "timestamp": "2025-10-13 22:15:32",
+    "user": "hi",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-10-13 22:15:37",
+    "user": "hôm nay thứ mấy",
+    "bot": "Hôm nay là Thứ Hai, ngày 13/10/2025, và bây giờ là 22:15. Nhân tiện, bạn có muốn xem ưu đãi hôm nay của HDBank không?",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-13 22:15:47",
+    "user": "kiểm tra số dư",
+    "bot": "Số dư hiện tại của bạn chỉ có 1 Jack thôi",
+    "intent": "check_balance"
+  },
+  {
+    "timestamp": "2025-10-13 22:25:43",
+    "user": "lãi suất như nào",
+    "bot": "Hiện tại, HDBank đang áp dụng mức lãi suất tiết kiệm dao động từ **4.5% đến 6.8%/năm**, tùy theo kỳ hạn gửi.  \n📅 Ví dụ:  \n- 1 tháng: 4.5%/năm  \n- 6 tháng: 5.8%/năm  \n- 12 tháng: 6.8%/năm  \n\nAnh/chị có muốn mình gửi link chi tiết bảng lãi suất cập nhật không?\n👉 https://www.hdbank.com.vn/vi/lai-suat-tiet-kiem",
+    "intent": "tra_cuu_lai_suat"
+  },
+  {
+    "timestamp": "2025-10-13 22:27:40",
+    "user": "hi",
+    "bot": "Cảm ơn bạn đã gửi lời chào.\nMình là e-HDBie, trợ lý ảo của HDBank.\nBạn cần mình hỗ trợ về thông tin tài khoản, vay vốn, hay ưu đãi hôm nay ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-10-13 22:27:45",
+    "user": "hi",
+    "bot": "Cảm ơn bạn đã gửi lời chào.\nMình là e-HDBie, trợ lý ảo của HDBank.\nBạn cần mình hỗ trợ về thông tin tài khoản, vay vốn, hay ưu đãi hôm nay ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-10-13 22:40:33",
+    "user": "hi",
+    "bot": "e-HDBie rất vui khi nhận được lời chào từ bạn.\nMình có thể hỗ trợ bạn tra cứu thông tin, tư vấn sản phẩm hoặc giải đáp thắc mắc về dịch vụ HDBank.\nBạn đang quan tâm đến nội dung nào để mình hỗ trợ ngay nhé?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-10-14 20:44:22",
+    "user": "xin chafo",
+    "bot": "Xin lỗi, thông tin mà bạn cần tìm kiếm nằm ngoài khả năng hỗ trợ của mình. Bạn có muốn mình tư vấn về vấn đề khác không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-10-14 20:44:26",
+    "user": "hi",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-10-14 20:44:34",
+    "user": "hôm nay là thứ mấy",
+    "bot": "Hôm nay là Thứ Ba, ngày 14/10/2025, và bây giờ là 20:44. Nhân tiện, bạn có muốn xem ưu đãi hôm nay của HDBank không?",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-14 20:53:11",
+    "user": "hi",
+    "bot": "Cảm ơn bạn đã gửi lời chào.\nMình là e-HDBie, trợ lý ảo của HDBank.\nBạn cần mình hỗ trợ về thông tin tài khoản, vay vốn, hay ưu đãi hôm nay ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-10-14 20:53:19",
+    "user": "nay thứ mấy",
+    "bot": "Hôm nay là Thứ Ba, ngày 14/10/2025, và bây giờ là 20:53. Nhân tiện, bạn có muốn xem ưu đãi hôm nay của HDBank không?",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-14 20:53:24",
+    "user": "hi",
+    "bot": "e-HDBie rất vui khi nhận được lời chào từ bạn.\nMình có thể hỗ trợ bạn tra cứu thông tin, tư vấn sản phẩm hoặc giải đáp thắc mắc về dịch vụ HDBank.\nBạn đang quan tâm đến nội dung nào để mình hỗ trợ ngay nhé?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-10-14 21:04:12",
+    "user": "ok",
+    "bot": "Xin lỗi, thông tin mà bạn cần tìm kiếm nằm ngoài khả năng hỗ trợ của mình. Bạn có muốn mình tư vấn về vấn đề khác không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-10-14 21:15:07",
+    "user": "hi",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-10-19 14:34:54",
+    "user": "hi",
+    "bot": "Cảm ơn bạn đã gửi lời chào.\nMình là e-HDBie, trợ lý ảo của HDBank.\nBạn cần mình hỗ trợ về thông tin tài khoản, vay vốn, hay ưu đãi hôm nay ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-10-19 14:40:37",
+    "user": "hôm nay thứ mấy",
+    "bot": "Hôm nay là Chủ Nhật, ngày 19/10/2025, và bây giờ là 14:40. Nhân tiện, bạn có muốn xem ưu đãi hôm nay của HDBank không?",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-19 14:53:24",
+    "user": "nay có ưu đãi gì",
+    "bot": "Hôm nay, Chủ Nhật (19/10/2025), HDBank có chương trình: Ưu đãi lãi suất tiết kiệm tăng thêm 0.2%.",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-10-19 14:53:46",
+    "user": "thứ hai có ưu đãi gì khong",
+    "bot": "Ngày mai, Thứ Hai (20/10/2025), HDBank có chương trình: Hoàn tiền 5% khi thanh toán qua thẻ HDBank.",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-10-19 14:57:24",
+    "user": "ngày kia có gì không",
+    "bot": "Xin lỗi, thông tin mà bạn cần tìm kiếm nằm ngoài khả năng hỗ trợ của mình. Bạn có muốn mình tư vấn về vấn đề khác không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-10-19 14:57:32",
+    "user": "ngày kia có ưu đãi gì",
+    "bot": "Ngày kia, Thứ Ba (21/10/2025), HDBank đang có chương trình Giảm 10% khi mua sắm online qua HDBank Mobile App.",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-10-19 15:00:14",
+    "user": "nay có chương trình gì",
+    "bot": "Hôm nay, Chủ Nhật (19/10/2025), HDBank đang có chương trình Ưu đãi lãi suất tiết kiệm tăng thêm 0.2%. Quý khách có muốn mình hướng dẫn không ạ",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-10-19 16:38:37",
+    "user": "hi",
+    "bot": "Cảm ơn bạn đã gửi lời chào.\nMình là e-HDBie, trợ lý ảo của HDBank.\nBạn cần mình hỗ trợ về thông tin tài khoản, vay vốn, hay ưu đãi hôm nay ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-10-19 16:52:18",
+    "user": "hi",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-10-19 16:52:24",
+    "user": "nay có ưu đãi gì",
+    "bot": "",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-10-19 16:54:25",
+    "user": "hi",
+    "bot": "Cảm ơn bạn đã gửi lời chào.\nMình là e-HDBie, trợ lý ảo của HDBank.\nBạn cần mình hỗ trợ về thông tin tài khoản, vay vốn, hay ưu đãi hôm nay ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-10-19 16:54:33",
+    "user": "nay có ưu đãi gì",
+    "bot": "Hiện chưa có chương trình khuyến mãi cho ngày 19/10/2025.",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-10-19 16:54:48",
+    "user": "mai có ưu đãi gì",
+    "bot": "Hiện chưa có chương trình khuyến mãi cho ngày 20/10/2025.",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-10-19 16:56:10",
+    "user": "nay có ưu đãi gì",
+    "bot": "Hiện chưa có chương trình khuyến mãi cho ngày 19/10/2025.",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-10-19 16:56:23",
+    "user": "nay có ưu đãi gì",
+    "bot": "Hiện chưa có chương trình khuyến mãi cho ngày 19/10/2025.",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-10-19 16:58:49",
+    "user": "hi",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-10-19 17:00:20",
+    "user": "nay có ưu đãi gì",
+    "bot": "Hiện chưa có chương trình khuyến mãi cho ngày 19/10/2025.",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-10-19 17:03:02",
+    "user": "mai có ưu đãi gì không",
+    "bot": "Hiện chưa có chương trình khuyến mãi cho ngày 20/10/2025.",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-10-19 17:03:21",
+    "user": "nay có ưu đãi gì không",
+    "bot": "Hôm nay (19/10/2025) HDBank có ưu đãi: Ưu đãi lãi suất tiết kiệm tăng thêm 0.2%.",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-10-19 17:05:08",
+    "user": "mai có ưu đãi gì",
+    "bot": "🎉 Chúc mừng Ngày Phụ Nữ Việt Nam – Nhận quà tặng đặc biệt!",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-10-19 17:05:18",
+    "user": "ngày kia có ưu đãi gì",
+    "bot": "Vào ngày 21/10/2025, HDBank có ưu đãi: Giảm 10% khi mua sắm online qua HDBank Mobile App.",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-10-19 17:06:06",
+    "user": "bây giờ là mấy giờ",
+    "bot": "Xin lỗi, thông tin mà bạn cần tìm kiếm nằm ngoài khả năng hỗ trợ của mình. Bạn có muốn mình tư vấn về vấn đề khác không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-10-19 17:06:12",
+    "user": "nay thứ mấy",
+    "bot": "Hôm nay là Chủ Nhật, ngày 19/10/2025, và bây giờ là 17:06. Bạn có muốn xem ưu đãi hôm nay không?",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-19 17:11:01",
+    "user": "nay có chương trình gì",
+    "bot": "Hôm nay (19/10/2025) HDBank có ưu đãi Ưu đãi lãi suất tiết kiệm tăng thêm 0.2%. Bạn đã tham khảo ưu đãi cho riêng mình chưa ạ?",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-10-19 17:16:39",
+    "user": "làm cách nào để vay tiền",
+    "bot": "Dạ, để vay tiền tại HDBank thì rất đơn giản ạ.\nBên mình có vài hình thức vay phổ biến:\nNếu bạn vay tín chấp, thì không cần tài sản đảm bảo, chỉ cần chứng minh thu nhập thôi, thời gian duyệt hồ sơ khoảng 1 ngày làm việc.\nCòn nếu bạn vay thế chấp, ví dụ vay mua nhà hoặc mua xe, thì lãi suất sẽ thấp hơn và thời hạn vay có thể lên tới vài chục năm.\nBạn có thể đăng ký trực tiếp trên website hdbank.com.vn, hoặc ghé chi nhánh gần nhất, nhân viên bên mình sẽ hỗ trợ chi tiết cho bạn luôn.\nNgoài ra, nếu bạn muốn được tư vấn nhanh, có thể gọi 1900 6060, sẽ có chuyên viên tư vấn cụ thể về hồ sơ và mức vay phù hợp với bạn nhé.",
+    "intent": "borrow_guide"
+  },
+  {
+    "timestamp": "2025-10-19 17:23:32",
+    "user": "hướng dẫn tôi vay được không",
+    "bot": "Xin lỗi, thông tin mà bạn cần tìm kiếm nằm ngoài khả năng hỗ trợ của mình. Bạn có muốn mình tư vấn về vấn đề khác không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-10-19 17:49:47",
+    "user": "ngày mai là thứ mấy",
+    "bot": "Hôm nay là Chủ Nhật, ngày 19/10/2025, và bây giờ là 17:49. Bạn có muốn xem ưu đãi hôm nay không?",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-19 17:52:13",
+    "user": "ngày mai là thứ mấy",
+    "bot": "Hôm nay là Chủ Nhật, ngày 19/10/2025. Hiện tại bây giờ là 17:52. Bạn có muốn mình xem ưu đãi của hôm nay giúp không?",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-19 17:52:25",
+    "user": "ngày mai là thứ mấy",
+    "bot": "Hôm nay là Chủ Nhật, ngày 19/10/2025. Hiện tại bây giờ là 17:52. Bạn có muốn mình xem ưu đãi của hôm nay giúp không?",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-19 17:52:39",
+    "user": "ngày mai là thứ mấy",
+    "bot": "Hôm nay là Chủ Nhật, ngày 19/10/2025. Hiện tại bây giờ là 17:52. Bạn có muốn mình xem ưu đãi của hôm nay giúp không?",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-19 17:56:23",
+    "user": "hi",
+    "bot": "e-HDBie rất vui khi nhận được lời chào từ bạn.\nMình có thể hỗ trợ bạn tra cứu thông tin, tư vấn sản phẩm hoặc giải đáp thắc mắc về dịch vụ HDBank.\nBạn đang quan tâm đến nội dung nào để mình hỗ trợ ngay nhé?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-10-19 17:56:27",
+    "user": "nay là thứ mấy",
+    "bot": "Hôm nay là Chủ Nhật, ngày 19/10/2025. Hiện tại bây giờ là 17:56. Bạn có muốn mình xem ưu đãi của hôm nay giúp không?",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-19 17:56:33",
+    "user": "mai thứ mấy",
+    "bot": "Hôm nay là Chủ Nhật, ngày 19/10/2025. Hiện tại bây giờ là 17:56. Bạn có muốn mình xem ưu đãi của hôm nay giúp không?",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-19 18:01:04",
+    "user": "nay là thứ mấy",
+    "bot": "Hôm nay là Chủ Nhật, ngày 19/10/2025. Hiện tại bây giờ là 18:01. Bạn có muốn mình xem ưu đãi của hôm nay giúp không?",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-19 18:01:09",
+    "user": "mai là thứ mấy",
+    "bot": "Hôm nay là Chủ Nhật, ngày 19/10/2025. Hiện tại bây giờ là 18:01. Bạn có muốn mình xem ưu đãi của hôm nay giúp không?",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-19 18:04:21",
+    "user": "hi",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-10-19 18:04:26",
+    "user": "nay là thứ mấy",
+    "bot": "Hôm nay là Chủ Nhật, ngày 19/10/2025. Hiện tại bây giờ là 18:04. Bạn có muốn mình xem ưu đãi của hôm nay giúp không?",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-19 18:04:30",
+    "user": "mai là thứ mấy",
+    "bot": "Hôm nay là Chủ Nhật, ngày 19/10/2025. Hiện tại bây giờ là 18:04. Bạn có muốn mình xem ưu đãi của hôm nay giúp không?",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-19 18:04:43",
+    "user": "mai có ưu đãi gì không",
+    "bot": "🎉 Chúc mừng Ngày Phụ Nữ Việt Nam – Nhận quà tặng đặc biệt!",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-10-19 18:04:52",
+    "user": "ngày kia có ưu đãi gì",
+    "bot": "Vào ngày 21/10/2025, HDBank có ưu đãi: Giảm 10% khi mua sắm online qua HDBank Mobile App. Bạn đã tham khảo ưu đãi cho riêng mình chưa ạ?",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-10-19 18:05:32",
+    "user": "nay thứ mấy",
+    "bot": "Ngày 19/10/2025 là Chủ Nhật.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-19 18:05:38",
+    "user": "ngày mai thứ mấy",
+    "bot": "Ngày 20/10/2025 là Thứ Hai.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-19 18:05:46",
+    "user": "nay là thứ mấy",
+    "bot": "Ngày 19/10/2025 là Chủ Nhật.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-19 18:05:56",
+    "user": "mai thứ mấy",
+    "bot": "Ngày 19/10/2025 là Chủ Nhật.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-19 18:06:34",
+    "user": "mai thứ mấy",
+    "bot": "Ngày 20/10/2025 là Thứ Hai.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-19 18:06:40",
+    "user": "ngày mai thứ mấy",
+    "bot": "Ngày 20/10/2025 là Thứ Hai.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-19 18:06:46",
+    "user": "kia thứ mấy",
+    "bot": "Ngày 21/10/2025 là Thứ Ba.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-19 18:06:50",
+    "user": "qua thứ mấy",
+    "bot": "Ngày 19/10/2025 là Chủ Nhật.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-19 18:07:15",
+    "user": "qua thứ mấy",
+    "bot": "Ngày 18/10/2025 là Thứ Bảy.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-19 18:11:26",
+    "user": "tôi muốn vay tiền",
+    "bot": "Dạ, để vay tiền tại HDBank thì rất đơn giản ạ.\nBên mình có vài hình thức vay phổ biến:\nNếu bạn vay tín chấp, thì không cần tài sản đảm bảo, chỉ cần chứng minh thu nhập thôi, thời gian duyệt hồ sơ khoảng 1 ngày làm việc.\nCòn nếu bạn vay thế chấp, ví dụ vay mua nhà hoặc mua xe, thì lãi suất sẽ thấp hơn và thời hạn vay có thể lên tới vài chục năm.\nBạn có thể đăng ký trực tiếp trên website hdbank.com.vn, hoặc ghé chi nhánh gần nhất, nhân viên bên mình sẽ hỗ trợ chi tiết cho bạn luôn.\nNgoài ra, nếu bạn muốn được tư vấn nhanh, có thể gọi 1900 6060, sẽ có chuyên viên tư vấn cụ thể về hồ sơ và mức vay phù hợp với bạn nhé.",
+    "intent": "borrow_guide"
+  },
+  {
+    "timestamp": "2025-10-19 19:46:10",
+    "user": "nay có ưu đãi gì",
+    "bot": "Hôm nay (19/10/2025) HDBank có ưu đãi Ưu đãi lãi suất tiết kiệm tăng thêm 0.2%. Bạn đã tham khảo ưu đãi cho riêng mình chưa ạ?",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-10-19 19:46:49",
+    "user": "nay có ưu đã gì",
+    "bot": "Hôm nay (19/10/2025) HDBank có ưu đãi Ưu đãi lãi suất tiết kiệm tăng thêm 0.2%. Bạn đã tham khảo ưu đãi cho riêng mình chưa ạ?",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-10-19 19:47:02",
+    "user": "nay có ưu đãi gì",
+    "bot": "Hôm nay (19/10/2025) HDBank có ưu đãi Ưu đãi lãi suất tiết kiệm tăng thêm 0.2%. Bạn đã tham khảo ưu đãi cho riêng mình chưa ạ?",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-10-19 19:47:49",
+    "user": "thứ ba có ưu đãi gì",
+    "bot": "Hôm nay (19/10/2025) HDBank có ưu đãi Ưu đãi lãi suất tiết kiệm tăng thêm 0.2%. Bạn đã tham khảo ưu đãi cho riêng mình chưa ạ?",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-10-19 19:53:35",
+    "user": "lãi suất",
+    "bot": "💰 Lãi suất hiện tại:\n- lai_suat_tiet_kiem: {'1_thang': '3.2%', '3_thang': '3.8%', '6_thang': '4.8%', '12_thang': '5.5%', '24_thang': '5.8%'}\n- lai_suat_vay: {'tieu_dung': '9.5%', 'mua_nha': '8.7%', 'mua_xe': '9.2%'}\n- ghi_chu: Dữ liệu mang tính minh họa, có thể thay đổi tùy thời điểm.",
+    "intent": "tra_cuu_lai_suat"
+  },
+  {
+    "timestamp": "2025-10-23 20:01:52",
+    "user": "hi",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-10-23 20:01:59",
+    "user": "xin chào",
+    "bot": "Chào mừng bạn!",
+    "intent": "Default Welcome Intent"
+  },
+  {
+    "timestamp": "2025-10-23 20:02:08",
+    "user": "nay là thứ mấy",
+    "bot": "Ngày 23/10/2025 là Thứ Năm.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-23 20:09:16",
+    "user": "hi",
+    "bot": "e-HDBie rất vui khi nhận được lời chào từ bạn.\nMình có thể hỗ trợ bạn tra cứu thông tin, tư vấn sản phẩm hoặc giải đáp thắc mắc về dịch vụ HDBank.\nBạn đang quan tâm đến nội dung nào để mình hỗ trợ ngay nhé?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-10-23 20:09:22",
+    "user": "nay thứ mấy",
+    "bot": "Hôm nay là Thứ Năm, hiện tại là 20 giờ 09 phút.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-23 20:09:28",
+    "user": "mai thứ mấy",
+    "bot": "Hôm nay là Thứ Năm, hiện tại là 20 giờ 09 phút.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-23 20:09:58",
+    "user": "mai thứ mấy",
+    "bot": "Hôm nay là Thứ Năm, hiện tại là 20 giờ 09 phút.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-23 20:10:20",
+    "user": "ngày mai thứ mấy",
+    "bot": "mai là Thứ Sáu, hiện tại là 20 giờ 10 phút.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-23 20:10:48",
+    "user": "ngày kia thứ mấy",
+    "bot": "Hôm nay là Thứ Năm, hiện tại là 20 giờ 10 phút.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-23 20:11:25",
+    "user": "ngày kia thứ mấy",
+    "bot": "Hôm nay là Thứ Năm, hiện tại là 20 giờ 11 phút.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-23 20:11:32",
+    "user": "hi",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-10-23 20:11:40",
+    "user": "ngày mai thứ mấy",
+    "bot": "Ngày mai là Thứ Sáu, hiện tại là 20 giờ 11 phút.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-23 20:14:01",
+    "user": "hi",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-10-23 20:14:07",
+    "user": "ngày mai thứ mấy",
+    "bot": "Ngày mai là Thứ Sáu, ngày 24/10/2025, hiện tại là 20 giờ 14 phút.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-23 20:14:18",
+    "user": "ngày kia là thứ mấy",
+    "bot": "Hôm nay là Thứ Năm, ngày 23/10/2025, hiện tại là 20 giờ 14 phút.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-23 20:16:37",
+    "user": "hi",
+    "bot": "e-HDBie rất vui khi nhận được lời chào từ bạn.\nMình có thể hỗ trợ bạn tra cứu thông tin, tư vấn sản phẩm hoặc giải đáp thắc mắc về dịch vụ HDBank.\nBạn đang quan tâm đến nội dung nào để mình hỗ trợ ngay nhé?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-10-23 20:16:43",
+    "user": "ngày mai thứ mấy",
+    "bot": "Ngày mai là Thứ Sáu, ngày 24/10/2025, hiện tại là 20 giờ 16 phút.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-23 20:16:49",
+    "user": "ngày kia thứ mấy",
+    "bot": "Ngày kia là Thứ Bảy, ngày 25/10/2025, hiện tại là 20 giờ 16 phút.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-23 20:16:58",
+    "user": "hôm qua thứ mấy",
+    "bot": "Hôm qua là Thứ Tư, ngày 22/10/2025, hiện tại là 20 giờ 16 phút.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-10-23 20:23:12",
+    "user": "nay có ưu đãi gì",
+    "bot": "Hôm nay (23/10/2025) HDBank có ưu đãi Miễn phí chuyển khoản liên ngân hàng 24/7. Bạn đã tham khảo ưu đãi cho riêng mình chưa ạ?",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-10-23 20:23:57",
+    "user": "mai có ưu đãi gì",
+    "bot": "Ngày mai (24/10/2025) HDBank có ưu đãi: Hoàn tiền 10% khi thanh toán hóa đơn điện nước. Bạn đã tham khảo ưu đãi cho riêng mình chưa ạ?",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-10-23 20:24:27",
+    "user": "lãi suất",
+    "bot": "💰 Lãi suất hiện tại:\n- lai_suat_tiet_kiem: {'1_thang': '3.2%', '3_thang': '3.8%', '6_thang': '4.8%', '12_thang': '5.5%', '24_thang': '5.8%'}\n- lai_suat_vay: {'tieu_dung': '9.5%', 'mua_nha': '8.7%', 'mua_xe': '9.2%'}\n- ghi_chu: Dữ liệu mang tính minh họa, có thể thay đổi tùy thời điểm.",
+    "intent": "tra_cuu_lai_suat"
+  },
+  {
+    "timestamp": "2025-10-23 20:24:59",
+    "user": "cách để vay tiền",
+    "bot": "Dạ, để vay tiền tại HDBank thì rất đơn giản ạ.\nBên mình có vài hình thức vay phổ biến:\nNếu bạn vay tín chấp, thì không cần tài sản đảm bảo, chỉ cần chứng minh thu nhập thôi, thời gian duyệt hồ sơ khoảng 1 ngày làm việc.\nCòn nếu bạn vay thế chấp, ví dụ vay mua nhà hoặc mua xe, thì lãi suất sẽ thấp hơn và thời hạn vay có thể lên tới vài chục năm.\nBạn có thể đăng ký trực tiếp trên website hdbank.com.vn, hoặc ghé chi nhánh gần nhất, nhân viên bên mình sẽ hỗ trợ chi tiết cho bạn luôn.\nNgoài ra, nếu bạn muốn được tư vấn nhanh, có thể gọi 1900 6060, sẽ có chuyên viên tư vấn cụ thể về hồ sơ và mức vay phù hợp với bạn nhé.",
+    "intent": "borrow_guide"
+  },
+  {
+    "timestamp": "2025-10-23 20:33:03",
+    "user": "kiểm tra số dư",
+    "bot": "Để đảm bảo an toàn cho thông tin tài khoản, HDBank không cung cấp tính năng tra cứu số dư trực tiếp qua chatbot. Quý khách vui lòng đăng nhập HDBank Internet Banking tại: https://hdbank.com.vn\n.",
+    "intent": "check_balance"
+  },
+  {
+    "timestamp": "2025-10-23 20:42:50",
+    "user": "khiếu nại dịch vụ",
+    "bot": "HDBank luôn mong muốn mang đến trải nghiệm tốt nhất. Bạn có thể nói rõ hơn vấn đề bạn chưa hài lòng để mình ghi nhận và chuyển bộ phận liên quan xử lý giúp bạn không?",
+    "intent": "complaint_first"
+  },
+  {
+    "timestamp": "2025-10-23 21:27:08",
+    "user": "quá tệ",
+    "bot": "Xin lỗi, thông tin mà bạn cần tìm kiếm nằm ngoài khả năng hỗ trợ của mình. Bạn có muốn mình tư vấn về vấn đề khác không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-10-23 21:27:18",
+    "user": "nhân viên quát tôi",
+    "bot": "Rất xin lỗi vì bạn đang gặp trải nghiệm chưa tốt, HDBank luôn mong muốn mang đến dịch vụ tốt nhất cho khách hàng, Bạn có thể cho biết cụ thể vấn đề hoặc dịch vụ nào khiến bạn chưa hài lòng để HDBank hỗ trợ nhanh nhất nhé, Rất tiếc vì sự cố này, HDBank ghi nhận phản ánh của bạn để cải thiện chất lượng phục vụ, Bạn có thể gửi nội dung khiếu nại trực tiếp tại https://www.hdbank.com.vn\n hoặc gọi tổng đài 19006060 để được hỗ trợ ngay, HDBank rất xin lỗi nếu bạn chưa hài lòng với thái độ phục vụ, vui lòng cho biết chi nhánh hoặc thời điểm giao dịch để HDBank kiểm tra và xử lý sớm nhất, Rất xin lỗi vì sự chậm trễ khiến bạn chưa hài lòng, HDBank đang cải thiện quy trình để phục vụ nhanh hơn, HDBank ghi nhận phản ánh của bạn về chất lượng dịch vụ và sẽ chuyển đến bộ phận liên quan để xử lý sớm nhất",
+    "intent": "complaint_second"
+  },
+  {
+    "timestamp": "2025-10-23 21:29:03",
+    "user": "nhân viên không tốt",
+    "bot": "Rất xin lỗi vì bạn gặp trải nghiệm chưa tốt. HDBank ghi nhận phản ánh của bạn và sẽ kiểm tra sớm nhất có thể. Bạn vui lòng cung cấp thêm chi tiết hoặc gửi thông tin tại https://www.hdbank.com.vn\n hay liên hệ tổng đài 19006060 để được hỗ trợ nhanh chóng.",
+    "intent": "complaint_second"
+  },
+  {
+    "timestamp": "2025-10-23 21:45:44",
+    "user": "có những chi nhánh nàp",
+    "bot": "Xin lỗi, thông tin mà bạn cần tìm kiếm nằm ngoài khả năng hỗ trợ của mình. Bạn có muốn mình tư vấn về vấn đề khác không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-10-24 10:22:03",
+    "user": "hi",
+    "bot": "Cảm ơn bạn đã gửi lời chào.\nMình là e-HDBie, trợ lý ảo của HDBank.\nBạn cần mình hỗ trợ về thông tin tài khoản, vay vốn, hay ưu đãi hôm nay ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-10-24 10:40:48",
+    "user": "hi",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-10-24 10:41:02",
+    "user": "tôi muốn tra cứu số dư",
+    "bot": "Để đảm bảo an toàn cho thông tin tài khoản, HDBank không cung cấp tính năng tra cứu số dư trực tiếp qua chatbot. Quý khách vui lòng đăng nhập HDBank Internet Banking tại: https://hdbank.com.vn\n.",
+    "intent": "check_balance"
+  },
+  {
+    "timestamp": "2025-10-24 10:44:17",
+    "user": "hi",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-10-24 10:45:13",
+    "user": "hôm nay có ưu đãi gì",
+    "bot": "Hôm nay (24/10/2025) HDBank có ưu đãi Hoàn tiền 10% khi thanh toán hóa đơn điện nước. Bạn đã tham khảo ưu đãi cho riêng mình chưa ạ?",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-11-04 20:54:40",
+    "user": "hi",
+    "bot": "Cảm ơn bạn đã gửi lời chào.\nMình là e-HDBie, trợ lý ảo của HDBank.\nBạn cần mình hỗ trợ về thông tin tài khoản, vay vốn, hay ưu đãi hôm nay ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-11-04 21:00:27",
+    "user": "Xin chào.",
+    "bot": "Chào mừng bạn!",
+    "intent": "Default Welcome Intent"
+  },
+  {
+    "timestamp": "2025-11-04 21:00:36",
+    "user": "Kiểm tra số dư giúp tôi.",
+    "bot": "Rất tiếc, mình chưa thể hỗ trợ kiểm tra số dư tài khoản trực tiếp trên kênh này để đảm bảo an toàn bảo mật cho bạn. Bạn vui lòng truy cập ứng dụng HDBank App hoặc đăng nhập Internet Banking tại https://online.hdbank.com.vn để xem thông tin tài khoản và số dư chi tiết nhé.",
+    "intent": "check_balance"
+  },
+  {
+    "timestamp": "2025-11-04 21:01:32",
+    "user": "Hôm nay có ưu đãi gì?",
+    "bot": "Hôm nay (04/11/2025) HDBank có ưu đãi Giảm 10% khi mua sắm online qua HDBank Mobile App. Bạn đã tham khảo ưu đãi cho riêng mình chưa ạ?",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-11-04 21:01:34",
+    "user": "Hôm nay có ưu đãi gì?",
+    "bot": "Hôm nay (04/11/2025) HDBank có ưu đãi Giảm 10% khi mua sắm online qua HDBank Mobile App. Bạn đã tham khảo ưu đãi cho riêng mình chưa ạ?",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-11-04 21:02:20",
+    "user": "Hôm nay là thứ mấy.",
+    "bot": "Hôm nay là Thứ Ba, ngày 4/11/2025, hiện tại là 21 giờ 02 phút.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-11-04 21:03:13",
+    "user": "Hôm nay là thứ mấy.",
+    "bot": "Hôm nay là Thứ Ba, ngày 4/11/2025, hiện tại là 21 giờ 03 phút.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-11-04 21:03:31",
+    "user": "Ờ kiểm tra số dư tài khoản của của tôi.",
+    "bot": "Rất tiếc, mình chưa thể hỗ trợ kiểm tra số dư tài khoản trực tiếp trên kênh này để đảm bảo an toàn bảo mật cho bạn. Bạn vui lòng truy cập ứng dụng HDBank App hoặc đăng nhập Internet Banking tại https://online.hdbank.com.vn để xem thông tin tài khoản và số dư chi tiết nhé.",
+    "intent": "check_balance"
+  },
+  {
+    "timestamp": "2025-11-04 21:05:00",
+    "user": "HII",
+    "bot": "Xin lỗi, thông tin mà bạn cần tìm kiếm nằm ngoài khả năng hỗ trợ của mình. Bạn có muốn mình tư vấn về vấn đề khác không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-04 21:05:04",
+    "user": "hi",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-11-04 21:05:15",
+    "user": "Hôm nay có ưu đãi gì?",
+    "bot": "Hôm nay (04/11/2025) HDBank có ưu đãi Giảm 10% khi mua sắm online qua HDBank Mobile App. Bạn đã tham khảo ưu đãi cho riêng mình chưa ạ?",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-11-04 22:20:48",
+    "user": "hi",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-11-04 22:21:49",
+    "user": "kiểm tra số dư",
+    "bot": "Để đảm bảo an toàn cho thông tin tài khoản, HDBank không cung cấp tính năng tra cứu số dư trực tiếp qua chatbot. Quý khách vui lòng đăng nhập HDBank Internet Banking tại: https://hdbank.com.vn\n.",
+    "intent": "check_balance"
+  },
+  {
+    "timestamp": "2025-11-04 22:51:06",
+    "user": "hi",
+    "bot": "Cảm ơn bạn đã gửi lời chào.\nMình là e-HDBie, trợ lý ảo của HDBank.\nBạn cần mình hỗ trợ về thông tin tài khoản, vay vốn, hay ưu đãi hôm nay ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-11-04 23:00:39",
+    "user": "Xin chào.",
+    "bot": "Chào mừng bạn!",
+    "intent": "Default Welcome Intent"
+  },
+  {
+    "timestamp": "2025-11-04 23:32:00",
+    "user": "hi",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-11-05 19:49:12",
+    "user": "hi",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-11-05 19:55:19",
+    "user": "hi",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-11-05 20:01:59",
+    "user": "hi",
+    "bot": "e-HDBie rất vui khi nhận được lời chào từ bạn.\nMình có thể hỗ trợ bạn tra cứu thông tin, tư vấn sản phẩm hoặc giải đáp thắc mắc về dịch vụ HDBank.\nBạn đang quan tâm đến nội dung nào để mình hỗ trợ ngay nhé?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-11-05 20:18:47",
+    "user": "hii",
+    "bot": "Xin lỗi, thông tin mà bạn cần tìm kiếm nằm ngoài khả năng hỗ trợ của mình. Bạn có muốn mình tư vấn về vấn đề khác không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-05 20:18:54",
+    "user": "hi",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-11-05 20:29:37",
+    "user": "Xin chào.",
+    "bot": "Xin chào!",
+    "intent": "Default Welcome Intent"
+  },
+  {
+    "timestamp": "2025-11-05 20:29:48",
+    "user": "Hôm nay là thứ mấy.",
+    "bot": "Hôm nay là Thứ Tư, ngày 5/11/2025, hiện tại là 20 giờ 29 phút.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-11-05 20:33:49",
+    "user": "Xin chào.",
+    "bot": "Chào bạn!",
+    "intent": "Default Welcome Intent"
+  },
+  {
+    "timestamp": "2025-11-05 20:33:57",
+    "user": "Hôm nay là thứ mấy.",
+    "bot": "Hôm nay là Thứ Tư, ngày 5/11/2025, hiện tại là 20 giờ 33 phút.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-11-05 20:34:16",
+    "user": "Xin chào.",
+    "bot": "Chúc bạn ngày mới tốt lành!",
+    "intent": "Default Welcome Intent"
+  },
+  {
+    "timestamp": "2025-11-05 20:34:33",
+    "user": "Hôm nay có ưu đãi gì?",
+    "bot": "Hôm nay (05/11/2025) HDBank có ưu đãi Tặng 50.000đ khi nạp điện thoại trên eBanking. Bạn đã tham khảo ưu đãi cho riêng mình chưa ạ?",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-11-05 20:37:47",
+    "user": "Xin chào.",
+    "bot": "Chào bạn!",
+    "intent": "Default Welcome Intent"
+  },
+  {
+    "timestamp": "2025-11-05 20:37:58",
+    "user": "Hôm nay là thứ mấy.",
+    "bot": "Hôm nay là Thứ Tư, ngày 5/11/2025, hiện tại là 20 giờ 37 phút.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-11-05 20:39:07",
+    "user": "Hướng dẫn tôi vay tiền.",
+    "bot": "Dạ, để vay tiền tại HDBank thì rất đơn giản ạ.\nBên mình có vài hình thức vay phổ biến:\nNếu bạn vay tín chấp, thì không cần tài sản đảm bảo, chỉ cần chứng minh thu nhập thôi, thời gian duyệt hồ sơ khoảng 1 ngày làm việc.\nCòn nếu bạn vay thế chấp, ví dụ vay mua nhà hoặc mua xe, thì lãi suất sẽ thấp hơn và thời hạn vay có thể lên tới vài chục năm.\nBạn có thể đăng ký trực tiếp trên website hdbank.com.vn, hoặc ghé chi nhánh gần nhất, nhân viên bên mình sẽ hỗ trợ chi tiết cho bạn luôn.\nNgoài ra, nếu bạn muốn được tư vấn nhanh, có thể gọi 1900 6060, sẽ có chuyên viên tư vấn cụ thể về hồ sơ và mức vay phù hợp với bạn nhé.",
+    "intent": "borrow_guide"
+  },
+  {
+    "timestamp": "2025-11-05 20:39:22",
+    "user": "hi",
+    "bot": "Cảm ơn bạn đã gửi lời chào.\nMình là e-HDBie, trợ lý ảo của HDBank.\nBạn cần mình hỗ trợ về thông tin tài khoản, vay vốn, hay ưu đãi hôm nay ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-11-05 20:39:36",
+    "user": "Về va chạm xe suv mới bọn nó mới thế đấy thôi.",
+    "bot": "Xin lỗi, thông tin mà bạn cần tìm kiếm nằm ngoài khả năng hỗ trợ của mình. Bạn có muốn mình tư vấn về vấn đề khác không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-05 20:40:05",
+    "user": "Xin chào em hỏi môi trường.",
+    "bot": "Chào mừng bạn!",
+    "intent": "Default Welcome Intent"
+  },
+  {
+    "timestamp": "2025-11-05 20:40:21",
+    "user": "hi",
+    "bot": "Cảm ơn bạn đã gửi lời chào.\nMình là e-HDBie, trợ lý ảo của HDBank.\nBạn cần mình hỗ trợ về thông tin tài khoản, vay vốn, hay ưu đãi hôm nay ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-11-05 20:44:57",
+    "user": "Xin chào.",
+    "bot": "Chào mừng bạn!",
+    "intent": "Default Welcome Intent"
+  },
+  {
+    "timestamp": "2025-11-05 20:45:03",
+    "user": "hi",
+    "bot": "e-HDBie rất vui khi nhận được lời chào từ bạn.\nMình có thể hỗ trợ bạn tra cứu thông tin, tư vấn sản phẩm hoặc giải đáp thắc mắc về dịch vụ HDBank.\nBạn đang quan tâm đến nội dung nào để mình hỗ trợ ngay nhé?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-11-05 20:48:23",
+    "user": "hi",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-11-05 20:48:34",
+    "user": "YouTube.",
+    "bot": "Xin lỗi, thông tin mà bạn cần tìm kiếm nằm ngoài khả năng hỗ trợ của mình. Bạn có muốn mình tư vấn về vấn đề khác không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-05 20:48:51",
+    "user": "hi",
+    "bot": "Cảm ơn bạn đã gửi lời chào.\nMình là e-HDBie, trợ lý ảo của HDBank.\nBạn cần mình hỗ trợ về thông tin tài khoản, vay vốn, hay ưu đãi hôm nay ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-11-05 20:54:13",
+    "user": "hi",
+    "bot": "Cảm ơn bạn đã gửi lời chào.\nMình là e-HDBie, trợ lý ảo của HDBank.\nBạn cần mình hỗ trợ về thông tin tài khoản, vay vốn, hay ưu đãi hôm nay ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-11-05 20:54:56",
+    "user": "hi",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-11-05 20:55:26",
+    "user": "Xin chào.",
+    "bot": "Chào bạn!",
+    "intent": "Default Welcome Intent"
+  },
+  {
+    "timestamp": "2025-11-05 20:56:52",
+    "user": "hi",
+    "bot": "e-HDBie rất vui khi nhận được lời chào từ bạn.\nMình có thể hỗ trợ bạn tra cứu thông tin, tư vấn sản phẩm hoặc giải đáp thắc mắc về dịch vụ HDBank.\nBạn đang quan tâm đến nội dung nào để mình hỗ trợ ngay nhé?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-11-05 21:03:18",
+    "user": "hi",
+    "bot": "Cảm ơn bạn đã gửi lời chào.\nMình là e-HDBie, trợ lý ảo của HDBank.\nBạn cần mình hỗ trợ về thông tin tài khoản, vay vốn, hay ưu đãi hôm nay ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-11-05 21:03:29",
+    "user": "Xin chào.",
+    "bot": "Xin chào!",
+    "intent": "Default Welcome Intent"
+  },
+  {
+    "timestamp": "2025-11-05 22:01:33",
+    "user": "hi",
+    "bot": "e-HDBie rất vui khi nhận được lời chào từ bạn.\nMình có thể hỗ trợ bạn tra cứu thông tin, tư vấn sản phẩm hoặc giải đáp thắc mắc về dịch vụ HDBank.\nBạn đang quan tâm đến nội dung nào để mình hỗ trợ ngay nhé?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-11-05 22:01:45",
+    "user": "nay thứ mấy",
+    "bot": "Hôm nay là Thứ Tư, ngày 5/11/2025, hiện tại là 22 giờ 01 phút.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-11-05 22:01:55",
+    "user": "Xin chào.",
+    "bot": "Chào bạn!",
+    "intent": "Default Welcome Intent"
+  },
+  {
+    "timestamp": "2025-11-05 22:02:03",
+    "user": "Hôm nay là thứ mấy.",
+    "bot": "Hôm nay là Thứ Tư, ngày 5/11/2025, hiện tại là 22 giờ 02 phút.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-11-05 22:03:43",
+    "user": "Hôm nay có ưu đãi gì?",
+    "bot": "Hôm nay (05/11/2025) HDBank có ưu đãi Tặng 50.000đ khi nạp điện thoại trên eBanking. Bạn đã tham khảo ưu đãi cho riêng mình chưa ạ?",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-11-05 22:05:40",
+    "user": "Xin chào.",
+    "bot": "Chào mừng bạn!",
+    "intent": "Default Welcome Intent"
+  },
+  {
+    "timestamp": "2025-11-05 22:07:02",
+    "user": "Xin chào.",
+    "bot": "Chào bạn!",
+    "intent": "Default Welcome Intent"
+  },
+  {
+    "timestamp": "2025-11-05 22:09:30",
+    "user": "hi",
+    "bot": "Cảm ơn bạn đã gửi lời chào.\nMình là e-HDBie, trợ lý ảo của HDBank.\nBạn cần mình hỗ trợ về thông tin tài khoản, vay vốn, hay ưu đãi hôm nay ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-11-05 22:09:37",
+    "user": "xin chào",
+    "bot": "Xin chào!",
+    "intent": "Default Welcome Intent"
+  },
+  {
+    "timestamp": "2025-11-05 22:09:45",
+    "user": "kiểm tra số dư",
+    "bot": "Để đảm bảo an toàn cho thông tin tài khoản, HDBank không cung cấp tính năng tra cứu số dư trực tiếp qua chatbot. Quý khách vui lòng đăng nhập HDBank Internet Banking tại: https://hdbank.com.vn\n.",
+    "intent": "check_balance"
+  },
+  {
+    "timestamp": "2025-11-05 22:09:57",
+    "user": "Hot lắm rồi.",
+    "bot": "Xin lỗi, thông tin mà bạn cần tìm kiếm nằm ngoài khả năng hỗ trợ của mình. Bạn có muốn mình tư vấn về vấn đề khác không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-05 22:11:31",
+    "user": "Xin chào.",
+    "bot": "Chúc bạn ngày mới tốt lành!",
+    "intent": "Default Welcome Intent"
+  },
+  {
+    "timestamp": "2025-11-05 22:11:38",
+    "user": "Hôm nay là thứ mấy.",
+    "bot": "Hôm nay là Thứ Tư, ngày 5/11/2025, hiện tại là 22 giờ 11 phút.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-11-05 22:12:17",
+    "user": "Xin chào.",
+    "bot": "Chào bạn!",
+    "intent": "Default Welcome Intent"
+  },
+  {
+    "timestamp": "2025-11-05 22:24:24",
+    "user": "Xin chào.",
+    "bot": "Xin chào!",
+    "intent": "Default Welcome Intent"
+  },
+  {
+    "timestamp": "2025-11-05 22:24:30",
+    "user": "Hôm nay là thứ mấy.",
+    "bot": "Hôm nay là Thứ Tư, ngày 5/11/2025, hiện tại là 22 giờ 24 phút.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-11-05 22:24:42",
+    "user": "Tôi muốn kiểm tra số dư.",
+    "bot": "Mình rất tiếc, hiện tại mình chưa thể xem số dư giúp bạn để đảm bảo bảo mật thông tin.\nBạn có thể mở ứng dụng HDBank hoặc truy cập: https://hdbank.com.vn để kiểm tra nhé.",
+    "intent": "check_balance"
+  },
+  {
+    "timestamp": "2025-11-05 22:24:54",
+    "user": "Em ở Quảng Châu.",
+    "bot": "Xin lỗi, thông tin mà bạn cần tìm kiếm nằm ngoài khả năng hỗ trợ của mình. Bạn có muốn mình tư vấn về vấn đề khác không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-05 22:25:17",
+    "user": "Tôi muốn khiếu nại.",
+    "bot": "Xin lỗi, thông tin mà bạn cần tìm kiếm nằm ngoài khả năng hỗ trợ của mình. Bạn có muốn mình tư vấn về vấn đề khác không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-05 22:25:32",
+    "user": "Tôi rất bức xúc.",
+    "bot": "Xin lỗi, thông tin mà bạn cần tìm kiếm nằm ngoài khả năng hỗ trợ của mình. Bạn có muốn mình tư vấn về vấn đề khác không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-05 22:25:49",
+    "user": "Xin chào.",
+    "bot": "Chúc bạn ngày mới tốt lành!",
+    "intent": "Default Welcome Intent"
+  },
+  {
+    "timestamp": "2025-11-05 22:27:48",
+    "user": "hi",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-11-05 22:27:51",
+    "user": "hi",
+    "bot": "Cảm ơn bạn đã gửi lời chào.\nMình là e-HDBie, trợ lý ảo của HDBank.\nBạn cần mình hỗ trợ về thông tin tài khoản, vay vốn, hay ưu đãi hôm nay ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-11-05 22:28:04",
+    "user": "Xin chào.",
+    "bot": "Xin chào!",
+    "intent": "Default Welcome Intent"
+  },
+  {
+    "timestamp": "2025-11-05 22:28:11",
+    "user": "Hôm nay có ưu đãi gì không?",
+    "bot": "Hôm nay (05/11/2025) HDBank có ưu đãi Tặng 50.000đ khi nạp điện thoại trên eBanking. Bạn đã tham khảo ưu đãi cho riêng mình chưa ạ?",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-11-06 20:30:11",
+    "user": "hi",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-11-06 20:47:54",
+    "user": "một số chi nhánh",
+    "bot": "Xin lỗi, thông tin mà bạn cần tìm kiếm nằm ngoài khả năng hỗ trợ của mình. Bạn có muốn mình tư vấn về vấn đề khác không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-06 20:52:58",
+    "user": "hi",
+    "bot": "Cảm ơn bạn đã gửi lời chào.\nMình là e-HDBie, trợ lý ảo của HDBank.\nBạn cần mình hỗ trợ về thông tin tài khoản, vay vốn, hay ưu đãi hôm nay ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-11-06 20:54:11",
+    "user": "hi",
+    "bot": "Cảm ơn bạn đã gửi lời chào.\nMình là e-HDBie, trợ lý ảo của HDBank.\nBạn cần mình hỗ trợ về thông tin tài khoản, vay vốn, hay ưu đãi hôm nay ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-11-06 20:54:41",
+    "user": "hi",
+    "bot": "e-HDBie rất vui khi nhận được lời chào từ bạn.\nMình có thể hỗ trợ bạn tra cứu thông tin, tư vấn sản phẩm hoặc giải đáp thắc mắc về dịch vụ HDBank.\nBạn đang quan tâm đến nội dung nào để mình hỗ trợ ngay nhé?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-11-06 20:54:51",
+    "user": "hdbank là gì",
+    "bot": "Xin lỗi, thông tin mà bạn cần tìm kiếm nằm ngoài khả năng hỗ trợ của mình. Bạn có muốn mình tư vấn về vấn đề khác không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-06 20:55:36",
+    "user": "có làm việc thứ bảy không",
+    "bot": "Xin lỗi, thông tin mà bạn cần tìm kiếm nằm ngoài khả năng hỗ trợ của mình. Bạn có muốn mình tư vấn về vấn đề khác không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-06 21:03:08",
+    "user": "hi",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-11-06 21:03:20",
+    "user": "hdbank là gì",
+    "bot": "HDBank là Ngân hàng TMCP Phát triển TP.HCM.",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-06 21:04:14",
+    "user": "dạy tôi nghỉ học được không",
+    "bot": "Xin lỗi, thông tin mà bạn cần tìm kiếm nằm ngoài khả năng hỗ trợ của mình. Bạn có muốn mình tư vấn về vấn đề khác không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-06 21:04:29",
+    "user": "giờ làm việc",
+    "bot": "Hôm nay là Thứ Năm, ngày 6/11/2025, hiện tại là 21 giờ 04 phút.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-11-06 21:04:40",
+    "user": "giờ làm việc của hdbank là lúc nào",
+    "bot": "HDBank làm việc từ 8h đến 17h, thứ Hai–thứ Sáu.",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-06 21:04:53",
+    "user": "có làm việc thứ bảy không",
+    "bot": "Một số chi nhánh có mở sáng thứ Bảy từ 8h đến 12h.",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-06 21:13:39",
+    "user": "hướng dẫn tôi vay mua xe được không",
+    "bot": "Xin lỗi, thông tin mà bạn cần tìm kiếm nằm ngoài khả năng hỗ trợ của mình. Bạn có muốn mình tư vấn về vấn đề khác không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-06 21:13:53",
+    "user": "vay mua xe",
+    "bot": "Xin lỗi, thông tin mà bạn cần tìm kiếm nằm ngoài khả năng hỗ trợ của mình. Bạn có muốn mình tư vấn về vấn đề khác không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-06 21:14:08",
+    "user": "giờ làm việc",
+    "bot": "Hôm nay là Thứ Năm, ngày 6/11/2025, hiện tại là 21 giờ 14 phút.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-11-06 21:14:17",
+    "user": "hdbank là gì",
+    "bot": "HDBank là Ngân hàng TMCP Phát triển TP.HCM.",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-06 21:14:30",
+    "user": "quên mật khẩu",
+    "bot": "Xin lỗi, thông tin mà bạn cần tìm kiếm nằm ngoài khả năng hỗ trợ của mình. Bạn có muốn mình tư vấn về vấn đề khác không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-06 21:16:39",
+    "user": "vay mua xe",
+    "bot": "HDBank cung cấp gói vay mua xe với thời hạn đến 7 năm, lãi suất cạnh tranh, hồ sơ linh hoạt.",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-06 21:16:47",
+    "user": "vay mua xe như thế nào",
+    "bot": "HDBank cung cấp gói vay mua xe với thời hạn đến 7 năm, lãi suất cạnh tranh, hồ sơ linh hoạt.",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-06 21:17:00",
+    "user": "tôi đăng nhập không được",
+    "bot": "Bạn thử kiểm tra lại kết nối mạng hoặc khởi động lại ứng dụng. Nếu vẫn không được, gọi tổng đài 1900 6060 để được hỗ trợ.",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-06 21:19:55",
+    "user": "quên mật khẩu thì làm thế nào nhỉ",
+    "bot": "Bạn có thể chọn tính năng 'Quên mật khẩu' trên ứng dụng HDBank Mobile để đặt lại mật khẩu.",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-06 21:33:28",
+    "user": "Xin chào.",
+    "bot": "Xin chào!",
+    "intent": "Default Welcome Intent"
+  },
+  {
+    "timestamp": "2025-11-06 21:33:45",
+    "user": "Giờ làm việc của hd bank.",
+    "bot": "HDBank làm việc từ thứ Hai đến thứ Sáu, sáng 8h00 - 11h30, chiều 13h00 - 17h00. Một số chi nhánh mở cửa sáng thứ Bảy đến 11h30.",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-06 21:38:30",
+    "user": "Xin chào.",
+    "bot": "Chào bạn!",
+    "intent": "Default Welcome Intent"
+  },
+  {
+    "timestamp": "2025-11-06 21:41:39",
+    "user": "Xin chào.",
+    "bot": "Chào mừng bạn!",
+    "intent": "Default Welcome Intent"
+  },
+  {
+    "timestamp": "2025-11-06 21:41:45",
+    "user": "Hôm nay là thứ mấy.",
+    "bot": "Hôm nay là Thứ Năm, ngày 6/11/2025, hiện tại là 21 giờ 41 phút.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-11-06 21:41:57",
+    "user": "Hôm nay có ưu đãi gì không?",
+    "bot": "Hôm nay (06/11/2025) HDBank có ưu đãi Miễn phí chuyển khoản liên ngân hàng 24/7. Bạn đã tham khảo ưu đãi cho riêng mình chưa ạ?",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-11-06 21:45:07",
+    "user": "Hôm nay là thứ mấy.",
+    "bot": "Hôm nay là Thứ Năm, ngày 6/11/2025, hiện tại là 21 giờ 45 phút.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-11-06 21:45:27",
+    "user": "Ngày mai có ưu đãi gì không?",
+    "bot": "Ngày mai (07/11/2025) HDBank có ưu đãi: Hoàn tiền 10% khi thanh toán hóa đơn điện nước. Bạn đã tham khảo ưu đãi cho riêng mình chưa ạ?",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-11-06 21:59:08",
+    "user": "chào bạn",
+    "bot": "Xin chào!",
+    "intent": "Default Welcome Intent"
+  },
+  {
+    "timestamp": "2025-11-06 21:59:40",
+    "user": "hdbank là gì",
+    "bot": "HDBank là Ngân hàng TMCP Phát triển Thành phố Hồ Chí Minh, một trong những ngân hàng thương mại cổ phần hàng đầu Việt Nam.",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-06 21:59:50",
+    "user": "nay có ưu đãi gì không",
+    "bot": "Hôm nay (06/11/2025) HDBank có ưu đãi Miễn phí chuyển khoản liên ngân hàng 24/7. Bạn đã tham khảo ưu đãi cho riêng mình chưa ạ?",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-11-06 22:00:18",
+    "user": "tôi quên mật khẩu rồi chỉ tôi cách lấy lại với",
+    "bot": "Bạn có thể chọn tính năng 'Quên mật khẩu' trên ứng dụng HDBank Mobile để đặt lại mật khẩu.",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-06 22:01:28",
+    "user": "Tôi muốn vay mua xe thì lấy tiền ở đâu?",
+    "bot": "Dạ, để vay tiền tại HDBank thì rất đơn giản ạ.\nBên mình có vài hình thức vay phổ biến:\nNếu bạn vay tín chấp, thì không cần tài sản đảm bảo, chỉ cần chứng minh thu nhập thôi, thời gian duyệt hồ sơ khoảng 1 ngày làm việc.\nCòn nếu bạn vay thế chấp, ví dụ vay mua nhà hoặc mua xe, thì lãi suất sẽ thấp hơn và thời hạn vay có thể lên tới vài chục năm.\nBạn có thể đăng ký trực tiếp trên website hdbank.com.vn, hoặc ghé chi nhánh gần nhất, nhân viên bên mình sẽ hỗ trợ chi tiết cho bạn luôn.\nNgoài ra, nếu bạn muốn được tư vấn nhanh, có thể gọi 1900 6060, sẽ có chuyên viên tư vấn cụ thể về hồ sơ và mức vay phù hợp với bạn nhé.",
+    "intent": "borrow_guide"
+  },
+  {
+    "timestamp": "2025-11-08 20:36:16",
+    "user": "chào bạn",
+    "bot": "Chúc bạn ngày mới tốt lành!",
+    "intent": "Default Welcome Intent"
+  },
+  {
+    "timestamp": "2025-11-08 20:36:30",
+    "user": "hôm nay có ưu đãi gì không?",
+    "bot": "Hôm nay (08/11/2025) HDBank có ưu đãi Giảm 20% khi đặt vé máy bay qua ứng dụng HDBank. Bạn đã tham khảo ưu đãi cho riêng mình chưa ạ?",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-11-08 20:38:06",
+    "user": "tôi quên mật khẩu để đăng nhập rồi",
+    "bot": "Bạn có thể chọn tính năng 'Quên mật khẩu' trên ứng dụng HDBank Mobile để đặt lại mật khẩu.",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-08 20:39:34",
+    "user": "hướng dẫn tôi vay tiền được không",
+    "bot": "Dạ, để vay tiền tại HDBank thì rất đơn giản ạ.\nBên mình có vài hình thức vay phổ biến:\nNếu bạn vay tín chấp, thì không cần tài sản đảm bảo, chỉ cần chứng minh thu nhập thôi, thời gian duyệt hồ sơ khoảng 1 ngày làm việc.\nCòn nếu bạn vay thế chấp, ví dụ vay mua nhà hoặc mua xe, thì lãi suất sẽ thấp hơn và thời hạn vay có thể lên tới vài chục năm.\nBạn có thể đăng ký trực tiếp trên website hdbank.com.vn, hoặc ghé chi nhánh gần nhất, nhân viên bên mình sẽ hỗ trợ chi tiết cho bạn luôn.\nNgoài ra, nếu bạn muốn được tư vấn nhanh, có thể gọi 1900 6060, sẽ có chuyên viên tư vấn cụ thể về hồ sơ và mức vay phù hợp với bạn nhé.",
+    "intent": "borrow_guide"
+  },
+  {
+    "timestamp": "2025-11-08 20:41:16",
+    "user": "lãi suất",
+    "bot": "💰 Lãi suất hiện tại:\n- lai_suat_tiet_kiem: {'1_thang': '3.2%', '3_thang': '3.8%', '6_thang': '4.8%', '12_thang': '5.5%', '24_thang': '5.8%'}\n- lai_suat_vay: {'tieu_dung': '9.5%', 'mua_nha': '8.7%', 'mua_xe': '9.2%'}\n- ghi_chu: Dữ liệu mang tính minh họa, có thể thay đổi tùy thời điểm.",
+    "intent": "tra_cuu_lai_suat"
+  },
+  {
+    "timestamp": "2025-11-08 20:41:27",
+    "user": "nay là thứ mấy",
+    "bot": "Hôm nay là Thứ Bảy, ngày 8/11/2025, hiện tại là 20 giờ 41 phút.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-11-08 21:11:52",
+    "user": "Xin chào.",
+    "bot": "Chào bạn!",
+    "intent": "Default Welcome Intent"
+  },
+  {
+    "timestamp": "2025-11-08 21:12:00",
+    "user": "Hôm nay là thứ mấy.",
+    "bot": "Hôm nay là Thứ Bảy, ngày 8/11/2025, hiện tại là 21 giờ 12 phút.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-11-08 21:12:14",
+    "user": "Tôi muốn vay tiền để mua nhà.",
+    "bot": "Xin lỗi, thông tin mà bạn cần tìm kiếm nằm ngoài khả năng hỗ trợ của mình. Bạn có muốn mình tư vấn về vấn đề khác không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-08 21:12:37",
+    "user": "HD bank là gì?",
+    "bot": "HDBank là Ngân hàng TMCP Phát triển Thành phố Hồ Chí Minh, một trong những ngân hàng thương mại cổ phần hàng đầu Việt Nam.",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-08 21:12:54",
+    "user": "HD bank là gì?",
+    "bot": "HDBank là Ngân hàng TMCP Phát triển Thành phố Hồ Chí Minh, một trong những ngân hàng thương mại cổ phần hàng đầu Việt Nam.",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-08 21:51:27",
+    "user": "hi bạn",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-11-08 21:51:37",
+    "user": "hdbank là gì",
+    "bot": "HDBank là Ngân hàng TMCP Phát triển Thành phố Hồ Chí Minh, một trong những ngân hàng thương mại cổ phần hàng đầu Việt Nam.",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-08 21:51:58",
+    "user": "nay có chương trình hay ưu đãi gì mới không",
+    "bot": "Hôm nay (08/11/2025) HDBank có ưu đãi Giảm 20% khi đặt vé máy bay qua ứng dụng HDBank. Bạn đã tham khảo ưu đãi cho riêng mình chưa ạ?",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-11-08 21:54:09",
+    "user": "mua nhà",
+    "bot": "💰 Lãi suất hiện tại:\n- lai_suat_tiet_kiem: {'1_thang': '3.2%', '3_thang': '3.8%', '6_thang': '4.8%', '12_thang': '5.5%', '24_thang': '5.8%'}\n- lai_suat_vay: {'tieu_dung': '9.5%', 'mua_nha': '8.7%', 'mua_xe': '9.2%'}\n- ghi_chu: Dữ liệu mang tính minh họa, có thể thay đổi tùy thời điểm.",
+    "intent": "tra_cuu_lai_suat"
+  },
+  {
+    "timestamp": "2025-11-08 21:54:18",
+    "user": "tra cứu lãi suất",
+    "bot": "💰 Lãi suất hiện tại:\n- lai_suat_tiet_kiem: {'1_thang': '3.2%', '3_thang': '3.8%', '6_thang': '4.8%', '12_thang': '5.5%', '24_thang': '5.8%'}\n- lai_suat_vay: {'tieu_dung': '9.5%', 'mua_nha': '8.7%', 'mua_xe': '9.2%'}\n- ghi_chu: Dữ liệu mang tính minh họa, có thể thay đổi tùy thời điểm.",
+    "intent": "tra_cuu_lai_suat"
+  },
+  {
+    "timestamp": "2025-11-08 21:54:25",
+    "user": "tôi muốn nghỉ học",
+    "bot": "Xin lỗi, thông tin mà bạn cần tìm kiếm nằm ngoài khả năng hỗ trợ của mình. Bạn có muốn mình tư vấn về vấn đề khác không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-08 21:54:32",
+    "user": "hướng dẫn tôi vay tiền",
+    "bot": "Dạ, để vay tiền tại HDBank thì rất đơn giản ạ.\nBên mình có vài hình thức vay phổ biến:\nNếu bạn vay tín chấp, thì không cần tài sản đảm bảo, chỉ cần chứng minh thu nhập thôi, thời gian duyệt hồ sơ khoảng 1 ngày làm việc.\nCòn nếu bạn vay thế chấp, ví dụ vay mua nhà hoặc mua xe, thì lãi suất sẽ thấp hơn và thời hạn vay có thể lên tới vài chục năm.\nBạn có thể đăng ký trực tiếp trên website hdbank.com.vn, hoặc ghé chi nhánh gần nhất, nhân viên bên mình sẽ hỗ trợ chi tiết cho bạn luôn.\nNgoài ra, nếu bạn muốn được tư vấn nhanh, có thể gọi 1900 6060, sẽ có chuyên viên tư vấn cụ thể về hồ sơ và mức vay phù hợp với bạn nhé.",
+    "intent": "borrow_guide"
+  },
+  {
+    "timestamp": "2025-11-08 21:54:38",
+    "user": "mai có ưu đãi gì",
+    "bot": "Ngày mai (09/11/2025) HDBank có ưu đãi: Lãi suất tiết kiệm tăng thêm 0.2%. Bạn đã tham khảo ưu đãi cho riêng mình chưa ạ?",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-11-08 21:55:12",
+    "user": "tôi muốn khiếu nại",
+    "bot": "Xin lỗi, thông tin mà bạn cần tìm kiếm nằm ngoài khả năng hỗ trợ của mình. Bạn có muốn mình tư vấn về vấn đề khác không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-08 21:55:36",
+    "user": "kiểm tra số dư",
+    "bot": "Mình rất tiếc, hiện tại mình chưa thể xem số dư giúp bạn để đảm bảo bảo mật thông tin.\nBạn có thể mở ứng dụng HDBank hoặc truy cập: https://hdbank.com.vn để kiểm tra nhé.",
+    "intent": "check_balance"
+  },
+  {
+    "timestamp": "2025-11-30 19:44:03",
+    "user": "xin chào",
+    "bot": "Chúc bạn ngày mới tốt lành!",
+    "intent": "Default Welcome Intent"
+  },
+  {
+    "timestamp": "2025-11-30 19:44:10",
+    "user": "hi",
+    "bot": "e-HDBie rất vui khi nhận được lời chào từ bạn.\nMình có thể hỗ trợ bạn tra cứu thông tin, tư vấn sản phẩm hoặc giải đáp thắc mắc về dịch vụ HDBank.\nBạn đang quan tâm đến nội dung nào để mình hỗ trợ ngay nhé?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-11-30 19:45:34",
+    "user": "xin chào",
+    "bot": "e-HDBie rất vui khi nhận được lời chào từ bạn.\nMình có thể hỗ trợ bạn tra cứu thông tin, tư vấn sản phẩm hoặc giải đáp thắc mắc về dịch vụ HDBank.\nBạn đang quan tâm đến nội dung nào để mình hỗ trợ ngay nhé?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-11-30 19:48:32",
+    "user": "hdbank là gì",
+    "bot": "HDBank là Ngân hàng TMCP Phát triển Thành phố Hồ Chí Minh, một trong những ngân hàng thương mại cổ phần hàng đầu Việt Nam.",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-30 19:48:42",
+    "user": "có những chi nhánh nào",
+    "bot": "Xin lỗi, thông tin mà bạn cần tìm kiếm nằm ngoài khả năng hỗ trợ của mình. Bạn có muốn mình tư vấn về vấn đề khác không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-30 19:50:46",
+    "user": "có những chi nhánh nào",
+    "bot": "",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-11-30 20:00:18",
+    "user": "hi",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-11-30 20:01:05",
+    "user": "chi nhánh",
+    "bot": "",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-11-30 20:01:25",
+    "user": "chi nhánh",
+    "bot": "",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-11-30 20:02:12",
+    "user": "hi",
+    "bot": "e-HDBie rất vui khi nhận được lời chào từ bạn.\nMình có thể hỗ trợ bạn tra cứu thông tin, tư vấn sản phẩm hoặc giải đáp thắc mắc về dịch vụ HDBank.\nBạn đang quan tâm đến nội dung nào để mình hỗ trợ ngay nhé?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-11-30 20:02:33",
+    "user": "có những chi nhánh nào",
+    "bot": "",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-11-30 20:06:40",
+    "user": "hi",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-11-30 20:09:50",
+    "user": "chi nhánh",
+    "bot": "📍 Chi nhánh bạn cần tìm:\n🏦 HDBank Nguyễn Đình Chiểu\n📌 Địa chỉ: 25 Nguyễn Đình Chiểu, Quận 1, TP.HCM\n📞 Điện thoại: 028 3829 1990",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-11-30 20:10:01",
+    "user": "có những chi nhánh nào",
+    "bot": "📍 Chi nhánh bạn cần tìm:\n🏦 HDBank Nguyễn Đình Chiểu\n📌 Địa chỉ: 25 Nguyễn Đình Chiểu, Quận 1, TP.HCM\n📞 Điện thoại: 028 3829 1990",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-11-30 20:12:07",
+    "user": "chi nhánh ở hà nội",
+    "bot": "📍 Chi nhánh bạn cần tìm:\n🏦 HDBank Nguyễn Đình Chiểu\n📌 Địa chỉ: 25 Nguyễn Đình Chiểu, Quận 1, TP.HCM\n📞 Điện thoại: 028 3829 1990",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-11-30 20:15:09",
+    "user": "hi",
+    "bot": "e-HDBie rất vui khi nhận được lời chào từ bạn.\nMình có thể hỗ trợ bạn tra cứu thông tin, tư vấn sản phẩm hoặc giải đáp thắc mắc về dịch vụ HDBank.\nBạn đang quan tâm đến nội dung nào để mình hỗ trợ ngay nhé?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-11-30 20:15:12",
+    "user": "chi nhánh",
+    "bot": "📋 Danh sách chi nhánh HDBank:\n\n=== TP.HCM ===\n- HDBank Nguyễn Đình Chiểu (25 Nguyễn Đình Chiểu, Quận 1, TP.HCM) – 028 3829 1990\n- HDBank Tân Bình (306 Trường Chinh, Quận Tân Bình, TP.HCM) – 028 3810 2222\n\n=== Hà Nội ===\n- HDBank Hai Bà Trưng (204 Hai Bà Trưng, Quận Hoàn Kiếm, Hà Nội) – 024 3945 6789\n- HDBank Cầu Giấy (55 Cầu Giấy, Quận Cầu Giấy, Hà Nội) – 024 3767 5566",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-11-30 20:15:25",
+    "user": "chi nhánh ở hà nội",
+    "bot": "📋 Danh sách chi nhánh HDBank:\n\n=== TP.HCM ===\n- HDBank Nguyễn Đình Chiểu (25 Nguyễn Đình Chiểu, Quận 1, TP.HCM) – 028 3829 1990\n- HDBank Tân Bình (306 Trường Chinh, Quận Tân Bình, TP.HCM) – 028 3810 2222\n\n=== Hà Nội ===\n- HDBank Hai Bà Trưng (204 Hai Bà Trưng, Quận Hoàn Kiếm, Hà Nội) – 024 3945 6789\n- HDBank Cầu Giấy (55 Cầu Giấy, Quận Cầu Giấy, Hà Nội) – 024 3767 5566",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-11-30 20:17:59",
+    "user": "có những chi nhánh nào",
+    "bot": "📋 Danh sách chi nhánh HDBank:\n\n=== TP.HCM ===\n- HDBank Nguyễn Đình Chiểu (25 Nguyễn Đình Chiểu, Quận 1, TP.HCM) – 028 3829 1990\n- HDBank Tân Bình (306 Trường Chinh, Quận Tân Bình, TP.HCM) – 028 3810 2222\n\n=== Hà Nội ===\n- HDBank Hai Bà Trưng (204 Hai Bà Trưng, Quận Hoàn Kiếm, Hà Nội) – 024 3945 6789\n- HDBank Cầu Giấy (55 Cầu Giấy, Quận Cầu Giấy, Hà Nội) – 024 3767 5566",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-11-30 20:18:08",
+    "user": "có chi nhánh ở hà nội không",
+    "bot": "📍 Chi nhánh tại Hà Nội:\n\n🏦 HDBank Hai Bà Trưng\n📌 204 Hai Bà Trưng, Quận Hoàn Kiếm, Hà Nội\n📞 024 3945 6789\n\n🏦 HDBank Cầu Giấy\n📌 55 Cầu Giấy, Quận Cầu Giấy, Hà Nội\n📞 024 3767 5566",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-11-30 20:18:18",
+    "user": "chi nhánh ở hcm",
+    "bot": "📍 Các chi nhánh phù hợp:\n\n🏦 HDBank Nguyễn Đình Chiểu — 25 Nguyễn Đình Chiểu, Quận 1, TP.HCM — 028 3829 1990\n🏦 HDBank Tân Bình — 306 Trường Chinh, Quận Tân Bình, TP.HCM — 028 3810 2222",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-11-30 20:19:18",
+    "user": "có chi nhánh ở tp.hcm",
+    "bot": "📍 Chi nhánh tại TP.HCM:\n\n🏦 HDBank Nguyễn Đình Chiểu\n📌 25 Nguyễn Đình Chiểu, Quận 1, TP.HCM\n📞 028 3829 1990\n\n🏦 HDBank Tân Bình\n📌 306 Trường Chinh, Quận Tân Bình, TP.HCM\n📞 028 3810 2222",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-11-30 20:22:22",
+    "user": "có chi nhánh nào ở hải phòng không",
+    "bot": "📍 Các chi nhánh phù hợp:\n\n🏦 HDBank Nguyễn Đình Chiểu — 25 Nguyễn Đình Chiểu, Quận 1, TP.HCM — 028 3829 1990\n🏦 HDBank Tân Bình — 306 Trường Chinh, Quận Tân Bình, TP.HCM — 028 3810 2222",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-11-30 20:26:04",
+    "user": "chi nhánh nào",
+    "bot": "📋 Danh sách chi nhánh HDBank:\n\n=== TP.HCM ===\n- HDBank Nguyễn Đình Chiểu (25 Nguyễn Đình Chiểu, Quận 1, TP.HCM) – 028 3829 1990\n- HDBank Tân Bình (306 Trường Chinh, Quận Tân Bình, TP.HCM) – 028 3810 2222\n\n=== Hà Nội ===\n- HDBank Hai Bà Trưng (204 Hai Bà Trưng, Quận Hoàn Kiếm, Hà Nội) – 024 3945 6789\n- HDBank Cầu Giấy (55 Cầu Giấy, Quận Cầu Giấy, Hà Nội) – 024 3767 5566",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-11-30 20:26:10",
+    "user": "chị nhánh hà nội",
+    "bot": "📍 Chi nhánh tại Hà Nội:\n\n🏦 HDBank Hai Bà Trưng\n📌 204 Hai Bà Trưng, Quận Hoàn Kiếm, Hà Nội\n📞 024 3945 6789\n\n🏦 HDBank Cầu Giấy\n📌 55 Cầu Giấy, Quận Cầu Giấy, Hà Nội\n📞 024 3767 5566",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-11-30 20:26:17",
+    "user": "chi nhánh tp.hcm",
+    "bot": "📍 Chi nhánh tại TP.HCM:\n\n🏦 HDBank Nguyễn Đình Chiểu\n📌 25 Nguyễn Đình Chiểu, Quận 1, TP.HCM\n📞 028 3829 1990\n\n🏦 HDBank Tân Bình\n📌 306 Trường Chinh, Quận Tân Bình, TP.HCM\n📞 028 3810 2222",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-11-30 20:26:26",
+    "user": "chi nhánh ở hải phòng",
+    "bot": "❗ Xin lỗi, hiện HDBank **chưa có chi nhánh tại Hải Phòng**.",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-11-30 20:26:55",
+    "user": "có chi nhánh ở ninh bình ko",
+    "bot": "❗ Xin lỗi, hiện HDBank **chưa có chi nhánh tại Ninh Bình Ko**.",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-11-30 20:27:35",
+    "user": "có chi nhánh ở ninh bình ko",
+    "bot": "❗ Xin lỗi, hiện HDBank chưa có chi nhánh tại Ninh Bình Ko.",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-11-30 20:32:43",
+    "user": "có những chi nhánh nào ở ninh bình",
+    "bot": "Xin lỗi, hiện HDBank chưa có chi nhánh tại Ninh Bình.",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-11-30 20:41:09",
+    "user": "có những chi nhánh nào",
+    "bot": "Danh sách chi nhánh HDBank:\n\n=== TP.HCM ===\n- HDBank Nguyễn Đình Chiểu (25 Nguyễn Đình Chiểu, Quận 1, TP.HCM) – 028 3829 1990\n- HDBank Tân Bình (306 Trường Chinh, Quận Tân Bình, TP.HCM) – 028 3810 2222\n\n=== Hà Nội ===\n- HDBank Hai Bà Trưng (204 Hai Bà Trưng, Quận Hoàn Kiếm, Hà Nội) – 024 3945 6789\n- HDBank Cầu Giấy (55 Cầu Giấy, Quận Cầu Giấy, Hà Nội) – 024 3767 5566",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-11-30 20:56:18",
+    "user": "2.",
+    "bot": "Xin lỗi, thông tin mà bạn cần tìm kiếm nằm ngoài khả năng hỗ trợ của mình. Bạn có muốn mình tư vấn về vấn đề khác không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-30 20:56:28",
+    "user": "Xin chào.",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-11-30 20:56:52",
+    "user": "Hôm nay có những ưu đãi nào?",
+    "bot": "Hôm nay (30/11/2025) HDBank có ưu đãi Lãi suất tiết kiệm tăng thêm 0.2%. Bạn đã tham khảo ưu đãi cho riêng mình chưa ạ?",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-11-30 20:57:14",
+    "user": "Tôi muốn khiếu nại.",
+    "bot": "Xin lỗi, thông tin mà bạn cần tìm kiếm nằm ngoài khả năng hỗ trợ của mình. Bạn có muốn mình tư vấn về vấn đề khác không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-30 20:57:52",
+    "user": "tôi muốn khiếu nại",
+    "bot": "Xin lỗi, thông tin mà bạn cần tìm kiếm nằm ngoài khả năng hỗ trợ của mình. Bạn có muốn mình tư vấn về vấn đề khác không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-30 20:58:19",
+    "user": "tra cứu lãi suất",
+    "bot": "💰 Lãi suất hiện tại:\n- lai_suat_tiet_kiem: {'1_thang': '3.2%', '3_thang': '3.8%', '6_thang': '4.8%', '12_thang': '5.5%', '24_thang': '5.8%'}\n- lai_suat_vay: {'tieu_dung': '9.5%', 'mua_nha': '8.7%', 'mua_xe': '9.2%'}\n- ghi_chu: Dữ liệu mang tính minh họa, có thể thay đổi tùy thời điểm.",
+    "intent": "tra_cuu_lai_suat"
+  },
+  {
+    "timestamp": "2025-11-30 20:59:21",
+    "user": "hướng dẫn vay tiền",
+    "bot": "Dạ, để vay tiền tại HDBank thì rất đơn giản ạ.\nBên mình có vài hình thức vay phổ biến:\nNếu bạn vay tín chấp, thì không cần tài sản đảm bảo, chỉ cần chứng minh thu nhập thôi, thời gian duyệt hồ sơ khoảng 1 ngày làm việc.\nCòn nếu bạn vay thế chấp, ví dụ vay mua nhà hoặc mua xe, thì lãi suất sẽ thấp hơn và thời hạn vay có thể lên tới vài chục năm.\nBạn có thể đăng ký trực tiếp trên website hdbank.com.vn, hoặc ghé chi nhánh gần nhất, nhân viên bên mình sẽ hỗ trợ chi tiết cho bạn luôn.\nNgoài ra, nếu bạn muốn được tư vấn nhanh, có thể gọi 1900 6060, sẽ có chuyên viên tư vấn cụ thể về hồ sơ và mức vay phù hợp với bạn nhé.",
+    "intent": "borrow_guide"
+  },
+  {
+    "timestamp": "2025-11-30 21:01:05",
+    "user": "hỗ trợ tôi khiếu nại",
+    "bot": "Rất xin lỗi vì bạn chưa hài lòng với trải nghiệm vừa rồi. Bạn có thể chia sẻ giúp mình cụ thể vấn đề bạn gặp phải được không ạ?",
+    "intent": "complaint_first"
+  },
+  {
+    "timestamp": "2025-11-30 21:01:27",
+    "user": "không hài lòng cách phục vụ",
+    "bot": "Rất xin lỗi vì bạn gặp trải nghiệm chưa tốt. HDBank ghi nhận phản ánh của bạn và sẽ kiểm tra sớm nhất có thể. Bạn vui lòng cung cấp thêm chi tiết hoặc gửi thông tin tại https://www.hdbank.com.vn\n hay liên hệ tổng đài 19006060 để được hỗ trợ nhanh chóng.",
+    "intent": "complaint_second"
+  },
+  {
+    "timestamp": "2025-11-30 21:01:40",
+    "user": "hi",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-11-30 21:01:45",
+    "user": "nay thứ nấy",
+    "bot": "Hôm nay là Chủ Nhật, ngày 30/11/2025, hiện tại là 21 giờ 01 phút.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-11-30 21:01:52",
+    "user": "tôi muốn khiếu nại",
+    "bot": "Xin lỗi, thông tin mà bạn cần tìm kiếm nằm ngoài khả năng hỗ trợ của mình. Bạn có muốn mình tư vấn về vấn đề khác không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-30 21:02:07",
+    "user": "hi",
+    "bot": "Cảm ơn bạn đã gửi lời chào.\nMình là e-HDBie, trợ lý ảo của HDBank.\nBạn cần mình hỗ trợ về thông tin tài khoản, vay vốn, hay ưu đãi hôm nay ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-11-30 21:02:15",
+    "user": "tôi muốn khiếu nại",
+    "bot": "Xin lỗi, thông tin mà bạn cần tìm kiếm nằm ngoài khả năng hỗ trợ của mình. Bạn có muốn mình tư vấn về vấn đề khác không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-11-30 21:02:22",
+    "user": "hỗ trợ tôi khiếu nại",
+    "bot": "HDBank luôn mong muốn mang đến trải nghiệm tốt nhất. Bạn có thể nói rõ hơn vấn đề bạn chưa hài lòng để mình ghi nhận và chuyển bộ phận liên quan xử lý giúp bạn không?",
+    "intent": "complaint_first"
+  },
+  {
+    "timestamp": "2025-11-30 21:03:20",
+    "user": "hi",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-11-30 21:03:23",
+    "user": "nay thứ mấy",
+    "bot": "Hôm nay là Chủ Nhật, ngày 30/11/2025, hiện tại là 21 giờ 03 phút.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-11-30 21:03:28",
+    "user": "tôi muốn khiếu nại",
+    "bot": "HDBank luôn mong muốn mang đến trải nghiệm tốt nhất. Bạn có thể nói rõ hơn vấn đề bạn chưa hài lòng để mình ghi nhận và chuyển bộ phận liên quan xử lý giúp bạn không?",
+    "intent": "complaint_first"
+  },
+  {
+    "timestamp": "2025-11-30 21:03:38",
+    "user": "nhân viên thái độ quá",
+    "bot": "Rất xin lỗi vì bạn gặp trải nghiệm chưa tốt. HDBank ghi nhận phản ánh của bạn và sẽ kiểm tra sớm nhất có thể. Bạn vui lòng cung cấp thêm chi tiết hoặc gửi thông tin tại https://www.hdbank.com.vn\n hay liên hệ tổng đài 19006060 để được hỗ trợ nhanh chóng.",
+    "intent": "complaint_second"
+  },
+  {
+    "timestamp": "2025-11-30 21:36:55",
+    "user": "bạn hỗ trợ những gì",
+    "bot": "e-HDBie là hệ thống Chatbot và Voicebot của HDBank, giúp bạn tra cứu thông tin tài chính, các chương trình ưu đãi, lãi suất, danh sách chi nhánh và hỗ trợ các câu hỏi thường gặp. Bạn có thể chat trực tiếp hoặc ra lệnh bằng giọng nói, hệ thống sẽ phản hồi nhanh và chính xác.",
+    "intent": "bot_function"
+  },
+  {
+    "timestamp": "2025-11-30 21:37:17",
+    "user": "bạn có thể làm gì",
+    "bot": "Chatbot hỗ trợ các chức năng chính như:\nTra cứu lãi suất hiện hành cho các loại tiết kiệm và khoản vay.\nTìm kiếm chi nhánh HDBank theo tỉnh/thành hoặc địa chỉ cụ thể.\nCập nhật chương trình ưu đãi, khuyến mãi theo ngày.\nTrả lời các câu hỏi thường gặp về dịch vụ ngân hàng.\nBạn có thể giao tiếp bằng gõ hoặc nói trực tiếp, hệ thống sẽ hiểu và trả lời tự nhiên.",
+    "intent": "bot_function"
+  },
+  {
+    "timestamp": "2025-11-30 21:37:58",
+    "user": "giả dụ tôi đang cần tiền để mua sắm, thì nên vay tiền như thế nào",
+    "bot": "Dạ, để vay tiền tại HDBank thì rất đơn giản ạ.\nBên mình có vài hình thức vay phổ biến:\nNếu bạn vay tín chấp, thì không cần tài sản đảm bảo, chỉ cần chứng minh thu nhập thôi, thời gian duyệt hồ sơ khoảng 1 ngày làm việc.\nCòn nếu bạn vay thế chấp, ví dụ vay mua nhà hoặc mua xe, thì lãi suất sẽ thấp hơn và thời hạn vay có thể lên tới vài chục năm.\nBạn có thể đăng ký trực tiếp trên website hdbank.com.vn, hoặc ghé chi nhánh gần nhất, nhân viên bên mình sẽ hỗ trợ chi tiết cho bạn luôn.\nNgoài ra, nếu bạn muốn được tư vấn nhanh, có thể gọi 1900 6060, sẽ có chuyên viên tư vấn cụ thể về hồ sơ và mức vay phù hợp với bạn nhé.",
+    "intent": "borrow_guide"
+  },
+  {
+    "timestamp": "2025-12-01 09:06:20",
+    "user": "hi",
+    "bot": "e-HDBie rất vui khi nhận được lời chào từ bạn.\nMình có thể hỗ trợ bạn tra cứu thông tin, tư vấn sản phẩm hoặc giải đáp thắc mắc về dịch vụ HDBank.\nBạn đang quan tâm đến nội dung nào để mình hỗ trợ ngay nhé?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-12-01 09:36:49",
+    "user": "bạn có thể làm gì",
+    "bot": "Chatbot hỗ trợ các chức năng chính như:\nTra cứu lãi suất hiện hành cho các loại tiết kiệm và khoản vay.\nTìm kiếm chi nhánh HDBank theo tỉnh/thành hoặc địa chỉ cụ thể.\nCập nhật chương trình ưu đãi, khuyến mãi theo ngày.\nTrả lời các câu hỏi thường gặp về dịch vụ ngân hàng.\nBạn có thể giao tiếp bằng gõ hoặc nói trực tiếp, hệ thống sẽ hiểu và trả lời tự nhiên.",
+    "intent": "bot_function"
+  },
+  {
+    "timestamp": "2025-12-01 09:37:38",
+    "user": "ví dụ tôi muốn vay tiền để đi du lịch, thì làm thế nào để vay tiền",
+    "bot": "Dạ, để vay tiền tại HDBank thì rất đơn giản ạ.\nBên mình có vài hình thức vay phổ biến:\nNếu bạn vay tín chấp, thì không cần tài sản đảm bảo, chỉ cần chứng minh thu nhập thôi, thời gian duyệt hồ sơ khoảng 1 ngày làm việc.\nCòn nếu bạn vay thế chấp, ví dụ vay mua nhà hoặc mua xe, thì lãi suất sẽ thấp hơn và thời hạn vay có thể lên tới vài chục năm.\nBạn có thể đăng ký trực tiếp trên website hdbank.com.vn, hoặc ghé chi nhánh gần nhất, nhân viên bên mình sẽ hỗ trợ chi tiết cho bạn luôn.\nNgoài ra, nếu bạn muốn được tư vấn nhanh, có thể gọi 1900 6060, sẽ có chuyên viên tư vấn cụ thể về hồ sơ và mức vay phù hợp với bạn nhé.",
+    "intent": "borrow_guide"
+  },
+  {
+    "timestamp": "2025-12-01 09:45:42",
+    "user": "giờ làm việc của hdbank là lúc nào",
+    "bot": "HDBank làm việc từ thứ Hai đến thứ Sáu, sáng 8h00 - 11h30, chiều 13h00 - 17h00. Một số chi nhánh mở cửa sáng thứ Bảy đến 11h30.",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-12-01 09:51:32",
+    "user": "hi",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-12-01 10:25:06",
+    "user": "xin chào",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-12-01 10:25:13",
+    "user": "ưu đãi hôm nay",
+    "bot": "Hôm nay (01/12/2025) HDBank có ưu đãi Hoàn tiền 5% khi thanh toán qua thẻ HDBank. Bạn đã tham khảo ưu đãi cho riêng mình chưa ạ?",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-12-01 10:25:28",
+    "user": "có chi nhánh nào ở hà nội không",
+    "bot": "Chi nhánh tại Hà Nội:\n\n🏦 HDBank Hai Bà Trưng\n 204 Hai Bà Trưng, Quận Hoàn Kiếm, Hà Nội\n 024 3945 6789\n\n🏦 HDBank Cầu Giấy\n 55 Cầu Giấy, Quận Cầu Giấy, Hà Nội\n 024 3767 5566",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-12-01 10:26:59",
+    "user": "Xin chào.",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-12-01 10:27:27",
+    "user": "HD bank có những chi nhánh nào?",
+    "bot": "Danh sách chi nhánh HDBank:\n\n=== TP.HCM ===\n- HDBank Nguyễn Đình Chiểu (25 Nguyễn Đình Chiểu, Quận 1, TP.HCM) – 028 3829 1990\n- HDBank Tân Bình (306 Trường Chinh, Quận Tân Bình, TP.HCM) – 028 3810 2222\n\n=== Hà Nội ===\n- HDBank Hai Bà Trưng (204 Hai Bà Trưng, Quận Hoàn Kiếm, Hà Nội) – 024 3945 6789\n- HDBank Cầu Giấy (55 Cầu Giấy, Quận Cầu Giấy, Hà Nội) – 024 3767 5566",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-12-01 10:36:35",
+    "user": "cho tôi hỏi lãi suất gửi tiết kiệm có kì hạn và không có kì hạn",
+    "bot": "💰 Lãi suất hiện tại:\n- lai_suat_tiet_kiem: {'1_thang': '3.2%', '3_thang': '3.8%', '6_thang': '4.8%', '12_thang': '5.5%', '24_thang': '5.8%'}\n- lai_suat_vay: {'tieu_dung': '9.5%', 'mua_nha': '8.7%', 'mua_xe': '9.2%'}\n- ghi_chu: Dữ liệu mang tính minh họa, có thể thay đổi tùy thời điểm.",
+    "intent": "tra_cuu_lai_suat"
+  },
+  {
+    "timestamp": "2025-12-06 10:03:55",
+    "user": "lãi suất ưu đãi như nào",
+    "bot": "💰 Lãi suất hiện tại:\n- lai_suat_tiet_kiem: {'1_thang': '3.2%', '3_thang': '3.8%', '6_thang': '4.8%', '12_thang': '5.5%', '24_thang': '5.8%'}\n- lai_suat_vay: {'tieu_dung': '9.5%', 'mua_nha': '8.7%', 'mua_xe': '9.2%'}\n- ghi_chu: Dữ liệu mang tính minh họa, có thể thay đổi tùy thời điểm.",
+    "intent": "tra_cuu_lai_suat"
+  },
+  {
+    "timestamp": "2025-12-06 10:11:08",
+    "user": "hi",
+    "bot": "e-HDBie rất vui khi nhận được lời chào từ bạn.\nMình có thể hỗ trợ bạn tra cứu thông tin, tư vấn sản phẩm hoặc giải đáp thắc mắc về dịch vụ HDBank.\nBạn đang quan tâm đến nội dung nào để mình hỗ trợ ngay nhé?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-12-06 10:11:14",
+    "user": "lãi suất như nào",
+    "bot": "💰 Lãi suất hiện tại:\n\n📌 Lãi suất tiết kiệm:\n- 1 thang: 3.2%\n- 3 thang: 3.8%\n- 6 thang: 4.8%\n- 12 thang: 5.5%\n- 24 thang: 5.8%\n\n📌 Lãi suất vay:\n- tieu dung: 9.5%\n- mua nha: 8.7%\n- mua xe: 9.2%\n\n📝 Ghi chú: Dữ liệu mang tính minh họa, có thể thay đổi tùy thời điểm.",
+    "intent": "tra_cuu_lai_suat"
+  },
+  {
+    "timestamp": "2025-12-06 10:13:32",
+    "user": "lãi suất như nào",
+    "bot": "💰 Lãi suất hiện tại:\n\n📌 Lãi suất tiết kiệm:\n- 1 thang: 3.2%\n- 3 thang: 3.8%\n- 6 thang: 4.8%\n- 12 thang: 5.5%\n- 24 thang: 5.8%\n\n📌 Lãi suất vay:\n- tieu dung: 9.5%\n- mua nha: 8.7%\n- mua xe: 9.2%\n\n📝 Ghi chú: Dữ liệu mang tính minh họa, có thể thay đổi tùy thời điểm.",
+    "intent": "tra_cuu_lai_suat"
+  },
+  {
+    "timestamp": "2025-12-06 10:14:09",
+    "user": "lãi suất như nào",
+    "bot": "💰 <b>Lãi suất hiện tại:</b><br><br><b>📌 Lãi suất tiết kiệm:</b><br>- 1 thang: 3.2%<br>- 3 thang: 3.8%<br>- 6 thang: 4.8%<br>- 12 thang: 5.5%<br>- 24 thang: 5.8%<br><br><b>📌 Lãi suất vay:</b><br>- tieu dung: 9.5%<br>- mua nha: 8.7%<br>- mua xe: 9.2%<br><br>📝 <i>Ghi chú:</i> Dữ liệu mang tính minh họa, có thể thay đổi tùy thời điểm.",
+    "intent": "tra_cuu_lai_suat"
+  },
+  {
+    "timestamp": "2025-12-06 10:14:27",
+    "user": "lãi suất như nào",
+    "bot": "💰 Lãi suất hiện tại:\n\n📌 Lãi suất tiết kiệm:\n- 1 thang: 3.2%\n- 3 thang: 3.8%\n- 6 thang: 4.8%\n- 12 thang: 5.5%\n- 24 thang: 5.8%\n\n📌 Lãi suất vay:\n- tieu dung: 9.5%\n- mua nha: 8.7%\n- mua xe: 9.2%\n\n📝 Ghi chú: Dữ liệu mang tính minh họa, có thể thay đổi tùy thời điểm.",
+    "intent": "tra_cuu_lai_suat"
+  },
+  {
+    "timestamp": "2025-12-06 10:15:27",
+    "user": "lãi suất như nào",
+    "bot": "💰 Lãi suất hiện tại:\n\n📌 Lãi suất tiết kiệm:\n- 1 thang: 3.2%\n- 3 thang: 3.8%\n- 6 thang: 4.8%\n- 12 thang: 5.5%\n- 24 thang: 5.8%\n\n📌 Lãi suất vay:\n- tieu dung: 9.5%\n- mua nha: 8.7%\n- mua xe: 9.2%\n\n📝 Ghi chú: Dữ liệu mang tính minh họa, có thể thay đổi tùy thời điểm.",
+    "intent": "tra_cuu_lai_suat"
+  },
+  {
+    "timestamp": "2025-12-07 15:57:02",
+    "user": "lãi suất như nào",
+    "bot": "💰 Lãi suất hiện tại:\n\n📌 Lãi suất tiết kiệm:\n- 1 tháng: 3.2%\n- 3 tháng: 3.8%\n- 6 tháng: 4.8%\n- 12 tháng: 5.5%\n- 24 tháng: 5.8%\n\n📌 Lãi suất vay:\n- tiêu dùng: 9.5%\n- mua nhà: 8.7%\n- mua xe: 9.2%\n\n📝 Ghi chú: Dữ liệu mang tính minh họa, có thể thay đổi tùy thời điểm.",
+    "intent": "tra_cuu_lai_suat"
+  },
+  {
+    "timestamp": "2025-12-07 15:57:44",
+    "user": "lãi suất",
+    "bot": "💰 Lãi suất hiện tại:\n\n Lãi suất tiết kiệm:\n- 1 tháng: 3.2%\n- 3 tháng: 3.8%\n- 6 tháng: 4.8%\n- 12 tháng: 5.5%\n- 24 tháng: 5.8%\n\n Lãi suất vay:\n- tiêu dùng: 9.5%\n- mua nhà: 8.7%\n- mua xe: 9.2%\n\n Ghi chú: Dữ liệu mang tính minh họa, có thể thay đổi tùy thời điểm.",
+    "intent": "tra_cuu_lai_suat"
+  },
+  {
+    "timestamp": "2025-12-07 15:57:59",
+    "user": "lãi suất",
+    "bot": " Lãi suất hiện tại:\n\n Lãi suất tiết kiệm:\n- 1 tháng: 3.2%\n- 3 tháng: 3.8%\n- 6 tháng: 4.8%\n- 12 tháng: 5.5%\n- 24 tháng: 5.8%\n\n Lãi suất vay:\n- tiêu dùng: 9.5%\n- mua nhà: 8.7%\n- mua xe: 9.2%\n\n Ghi chú: Dữ liệu mang tính minh họa, có thể thay đổi tùy thời điểm.",
+    "intent": "tra_cuu_lai_suat"
+  },
+  {
+    "timestamp": "2025-12-07 15:59:13",
+    "user": "lãi suất",
+    "bot": " Lãi suất hiện tại:\n\n Lãi suất tiết kiệm bao gồm:\n- 1 tháng: 3.2%\n- 3 tháng: 3.8%\n- 6 tháng: 4.8%\n- 12 tháng: 5.5%\n- 24 tháng: 5.8%\n\n Lãi suất vay bao gồm:\n- tiêu dùng: 9.5%\n- mua nhà: 8.7%\n- mua xe: 9.2%\n\n Ghi chú: Dữ liệu mang tính minh họa, có thể thay đổi tùy thời điểm.",
+    "intent": "tra_cuu_lai_suat"
+  },
+  {
+    "timestamp": "2025-12-07 16:03:50",
+    "user": "lãi suất",
+    "bot": "💰 Lãi suất hiện tại:\n\n📌 Lãi suất tiết kiệm bao gồm:\n- 1 tháng: 3.2%\n- 3 tháng: 3.8%\n- 6 tháng: 4.8%\n- 12 tháng: 5.5%\n- 24 tháng: 5.8%\n\n📌 Lãi suất vay bao gồm:\n- tiêu dùng: 9.5%\n- mua nhà: 8.7%\n- mua xe: 9.2%\n\nℹ️ Ghi chú: Dữ liệu mang tính minh họa, có thể thay đổi tùy thời điểm.",
+    "intent": "tra_cuu_lai_suat"
+  },
+  {
+    "timestamp": "2025-12-07 16:06:11",
+    "user": "lãi suất",
+    "bot": "💰 <b>Lãi suất hiện tại:</b><br><br>📌 <b>Lãi suất tiết kiệm bao gồm:</b><br>- 1 tháng: 3.2%<br>- 3 tháng: 3.8%<br>- 6 tháng: 4.8%<br>- 12 tháng: 5.5%<br>- 24 tháng: 5.8%<br><br>📌 <b>Lãi suất vay bao gồm:</b><br>- tiêu dùng: 9.5%<br>- mua nhà: 8.7%<br>- mua xe: 9.2%<br><br>ℹ️ <b>Ghi chú:</b> Dữ liệu mang tính minh họa, có thể thay đổi tùy thời điểm.",
+    "intent": "tra_cuu_lai_suat"
+  },
+  {
+    "timestamp": "2025-12-07 16:07:02",
+    "user": "lãi suất",
+    "bot": " Lãi suất hiện tại:\n\n Lãi suất tiết kiệm bao gồm:\n- 1 tháng: 3.2%\n- 3 tháng: 3.8%\n- 6 tháng: 4.8%\n- 12 tháng: 5.5%\n- 24 tháng: 5.8%\n\n Lãi suất vay bao gồm:\n- tiêu dùng: 9.5%\n- mua nhà: 8.7%\n- mua xe: 9.2%\n\n Ghi chú: Dữ liệu mang tính minh họa, có thể thay đổi tùy thời điểm.",
+    "intent": "tra_cuu_lai_suat"
+  },
+  {
+    "timestamp": "2025-12-07 16:23:21",
+    "user": "hi",
+    "bot": "Cảm ơn bạn đã gửi lời chào.\nMình là e-HDBie, trợ lý ảo của HDBank.\nBạn cần mình hỗ trợ về thông tin tài khoản, vay vốn, hay ưu đãi hôm nay ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-12-07 16:23:28",
+    "user": "lãi suất như nào",
+    "bot": " Lãi suất hiện tại:\n\n Lãi suất tiết kiệm bao gồm:\n- 1 tháng: 3.2%\n- 3 tháng: 3.8%\n- 6 tháng: 4.8%\n- 12 tháng: 5.5%\n- 24 tháng: 5.8%\n\n Lãi suất vay bao gồm:\n- tiêu dùng: 9.5%\n- mua nhà: 8.7%\n- mua xe: 9.2%\n\n Ghi chú: Dữ liệu mang tính minh họa, có thể thay đổi tùy thời điểm.",
+    "intent": "tra_cuu_lai_suat"
+  },
+  {
+    "timestamp": "2025-12-07 16:24:04",
+    "user": "lãi suất",
+    "bot": "💰 <b>Lãi suất hiện tại:</b><br><br>📌 <b>Lãi suất tiết kiệm bao gồm:</b><br>- 1 tháng: 3.2%<br>- 3 tháng: 3.8%<br>- 6 tháng: 4.8%<br>- 12 tháng: 5.5%<br>- 24 tháng: 5.8%<br><br>📌 <b>Lãi suất vay bao gồm:</b><br>- tiêu dùng: 9.5%<br>- mua nhà: 8.7%<br>- mua xe: 9.2%<br><br>ℹ️ <b>Ghi chú:</b> Dữ liệu mang tính minh họa, có thể thay đổi tùy thời điểm.",
+    "intent": "tra_cuu_lai_suat"
+  },
+  {
+    "timestamp": "2025-12-07 16:24:35",
+    "user": "ở hà nội có những chi nhánh nào",
+    "bot": "Chi nhánh tại Hà Nội:\n\n🏦 HDBank Hai Bà Trưng\n 204 Hai Bà Trưng, Quận Hoàn Kiếm, Hà Nội\n 024 3945 6789\n\n🏦 HDBank Cầu Giấy\n 55 Cầu Giấy, Quận Cầu Giấy, Hà Nội\n 024 3767 5566",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-12-07 16:26:44",
+    "user": "lãi suất vay như nào",
+    "bot": "💰 <b>Lãi suất hiện tại:</b><br><br>📌 <b>Lãi suất tiết kiệm bao gồm:</b><br>- 1 tháng: 3.2%<br>- 3 tháng: 3.8%<br>- 6 tháng: 4.8%<br>- 12 tháng: 5.5%<br>- 24 tháng: 5.8%<br><br>📌 <b>Lãi suất vay bao gồm:</b><br>- tiêu dùng: 9.5%<br>- mua nhà: 8.7%<br>- mua xe: 9.2%<br><br>ℹ️ <b>Ghi chú:</b> Dữ liệu mang tính minh họa, có thể thay đổi tùy thời điểm.",
+    "intent": "tra_cuu_lai_suat"
+  },
+  {
+    "timestamp": "2025-12-12 22:42:27",
+    "user": "xin chào",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-12-12 22:42:37",
+    "user": "nay có ưu đãi gì không",
+    "bot": "Hôm nay (12/12/2025) HDBank có ưu đãi Hoàn tiền 10% khi thanh toán hóa đơn điện nước. Bạn đã tham khảo ưu đãi cho riêng mình chưa ạ?",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-12-12 22:42:52",
+    "user": "ở hà nội có những chi nhánh nào",
+    "bot": "Chi nhánh tại Hà Nội:\n\n🏦 HDBank Hai Bà Trưng\n 204 Hai Bà Trưng, Quận Hoàn Kiếm, Hà Nội\n 024 3945 6789\n\n🏦 HDBank Cầu Giấy\n 55 Cầu Giấy, Quận Cầu Giấy, Hà Nội\n 024 3767 5566",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-12-12 22:43:13",
+    "user": "thông tin về lãi suất",
+    "bot": "💰 <b>Lãi suất hiện tại:</b><br><br>📌 <b>Lãi suất tiết kiệm bao gồm:</b><br>- 1 tháng: 3.2%<br>- 3 tháng: 3.8%<br>- 6 tháng: 4.8%<br>- 12 tháng: 5.5%<br>- 24 tháng: 5.8%<br><br>📌 <b>Lãi suất vay bao gồm:</b><br>- tiêu dùng: 9.5%<br>- mua nhà: 8.7%<br>- mua xe: 9.2%<br><br>ℹ️ <b>Ghi chú:</b> Dữ liệu mang tính minh họa, có thể thay đổi tùy thời điểm.",
+    "intent": "tra_cuu_lai_suat"
+  },
+  {
+    "timestamp": "2025-12-12 22:43:36",
+    "user": "quên mật khẩu rồi",
+    "bot": "Bạn có thể chọn tính năng 'Quên mật khẩu' trên ứng dụng HDBank Mobile để đặt lại mật khẩu.",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-12-12 22:43:58",
+    "user": "hdbank hỗ trợ những gì",
+    "bot": "Xin lỗi, thông tin mà bạn cần tìm kiếm nằm ngoài khả năng hỗ trợ của mình. Bạn có muốn mình tư vấn về vấn đề khác không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-12-12 22:44:28",
+    "user": "hdbank là gì",
+    "bot": "HDBank là Ngân hàng TMCP Phát triển Thành phố Hồ Chí Minh, một trong những ngân hàng thương mại cổ phần hàng đầu Việt Nam.",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-12-12 22:44:53",
+    "user": "hướng dẫn tôi vay tiền được không",
+    "bot": "Dạ, để vay tiền tại HDBank thì rất đơn giản ạ.\nBên mình có vài hình thức vay phổ biến:\nNếu bạn vay tín chấp, thì không cần tài sản đảm bảo, chỉ cần chứng minh thu nhập thôi, thời gian duyệt hồ sơ khoảng 1 ngày làm việc.\nCòn nếu bạn vay thế chấp, ví dụ vay mua nhà hoặc mua xe, thì lãi suất sẽ thấp hơn và thời hạn vay có thể lên tới vài chục năm.\nBạn có thể đăng ký trực tiếp trên website hdbank.com.vn, hoặc ghé chi nhánh gần nhất, nhân viên bên mình sẽ hỗ trợ chi tiết cho bạn luôn.\nNgoài ra, nếu bạn muốn được tư vấn nhanh, có thể gọi 1900 6060, sẽ có chuyên viên tư vấn cụ thể về hồ sơ và mức vay phù hợp với bạn nhé.",
+    "intent": "borrow_guide"
+  },
+  {
+    "timestamp": "2025-12-12 22:45:14",
+    "user": "lãi suất gồm những gì nhỉ",
+    "bot": "💰 <b>Lãi suất hiện tại:</b><br><br>📌 <b>Lãi suất tiết kiệm bao gồm:</b><br>- 1 tháng: 3.2%<br>- 3 tháng: 3.8%<br>- 6 tháng: 4.8%<br>- 12 tháng: 5.5%<br>- 24 tháng: 5.8%<br><br>📌 <b>Lãi suất vay bao gồm:</b><br>- tiêu dùng: 9.5%<br>- mua nhà: 8.7%<br>- mua xe: 9.2%<br><br>ℹ️ <b>Ghi chú:</b> Dữ liệu mang tính minh họa, có thể thay đổi tùy thời điểm.",
+    "intent": "tra_cuu_lai_suat"
+  },
+  {
+    "timestamp": "2025-12-13 12:36:02",
+    "user": "hi",
+    "bot": "Cảm ơn bạn đã gửi lời chào.\nMình là e-HDBie, trợ lý ảo của HDBank.\nBạn cần mình hỗ trợ về thông tin tài khoản, vay vốn, hay ưu đãi hôm nay ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-12-13 12:36:13",
+    "user": "hôm nay có ưu đãi gì",
+    "bot": "Hôm nay (13/12/2025) HDBank có ưu đãi Giảm 20% khi đặt vé máy bay qua ứng dụng HDBank. Bạn đã tham khảo ưu đãi cho riêng mình chưa ạ?",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-12-13 12:36:40",
+    "user": "mai có ưu đãi gì",
+    "bot": "Ngày mai (14/12/2025) HDBank có ưu đãi: Lãi suất tiết kiệm tăng thêm 0.2%. Bạn đã tham khảo ưu đãi cho riêng mình chưa ạ?",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-12-13 12:36:53",
+    "user": "ba hôm nữa có ưu đãi gì",
+    "bot": "Hôm nay (13/12/2025) HDBank có ưu đãi Giảm 20% khi đặt vé máy bay qua ứng dụng HDBank. Bạn đã tham khảo ưu đãi cho riêng mình chưa ạ?",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-12-13 12:37:09",
+    "user": "ngài kia có ưu đãi gì",
+    "bot": "Vào ngày 15/12/2025, HDBank có ưu đãi: Hoàn tiền 5% khi thanh toán qua thẻ HDBank. Bạn đã tham khảo ưu đãi cho riêng mình chưa ạ?",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-12-13 12:37:39",
+    "user": "3 hôm nữa có ưu đãi gì",
+    "bot": "Vào ngày 16/12/2025, HDBank có ưu đãi: Giảm 10% khi mua sắm online qua HDBank Mobile App. Bạn đã tham khảo ưu đãi cho riêng mình chưa ạ?",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-12-13 12:53:50",
+    "user": "lãi suất",
+    "bot": "💰 <b>Lãi suất hiện tại:</b><br><br>📌 <b>Lãi suất tiết kiệm bao gồm:</b><br>- 1 tháng: 3.2%<br>- 3 tháng: 3.8%<br>- 6 tháng: 4.8%<br>- 12 tháng: 5.5%<br>- 24 tháng: 5.8%<br><br>📌 <b>Lãi suất vay bao gồm:</b><br>- tiêu dùng: 9.5%<br>- mua nhà: 8.7%<br>- mua xe: 9.2%<br><br>ℹ️ <b>Ghi chú:</b> Dữ liệu mang tính minh họa, có thể thay đổi tùy thời điểm.",
+    "intent": "tra_cuu_lai_suat"
+  },
+  {
+    "timestamp": "2025-12-13 13:01:24",
+    "user": "tôi muốn khiếu nại",
+    "bot": "Rất xin lỗi vì bạn chưa hài lòng với trải nghiệm vừa rồi. Bạn có thể chia sẻ giúp mình cụ thể vấn đề bạn gặp phải được không ạ?",
+    "intent": "complaint_first"
+  },
+  {
+    "timestamp": "2025-12-13 15:07:07",
+    "user": "nay là thứ mấy",
+    "bot": "Hôm nay là Thứ Bảy, ngày 13/12/2025, hiện tại là 15 giờ 07 phút.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-12-13 15:07:26",
+    "user": "mai thứ mấy",
+    "bot": "Hôm nay là Thứ Bảy, ngày 13/12/2025, hiện tại là 15 giờ 07 phút.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-12-13 15:07:35",
+    "user": "ngày mai là thứ mấy",
+    "bot": "Ngày mai là Chủ Nhật, ngày 14/12/2025, hiện tại là 15 giờ 07 phút.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-12-13 15:07:45",
+    "user": "3 hôm nữa là thứ mấy",
+    "bot": "3 hôm nữa là Thứ Ba, ngày 16/12/2025, hiện tại là 15 giờ 07 phút.",
+    "intent": "time"
+  },
+  {
+    "timestamp": "2025-12-13 15:26:33",
+    "user": "có những chi nhánh nào",
+    "bot": "Danh sách chi nhánh HDBank:\n\n=== TP.HCM ===\n- HDBank Nguyễn Đình Chiểu (25 Nguyễn Đình Chiểu, Quận 1, TP.HCM) – 028 3829 1990\n- HDBank Tân Bình (306 Trường Chinh, Quận Tân Bình, TP.HCM) – 028 3810 2222\n\n=== Hà Nội ===\n- HDBank Hai Bà Trưng (204 Hai Bà Trưng, Quận Hoàn Kiếm, Hà Nội) – 024 3945 6789\n- HDBank Cầu Giấy (55 Cầu Giấy, Quận Cầu Giấy, Hà Nội) – 024 3767 5566",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-12-13 15:31:17",
+    "user": "ở Hà Nội có chi nhánh nào nhở",
+    "bot": "Chi nhánh tại Hà Nội:\n\n🏦 HDBank Hai Bà Trưng\n 204 Hai Bà Trưng, Quận Hoàn Kiếm, Hà Nội\n 024 3945 6789\n\n🏦 HDBank Cầu Giấy\n 55 Cầu Giấy, Quận Cầu Giấy, Hà Nội\n 024 3767 5566",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-12-13 15:36:34",
+    "user": "ở hải phòng có chi nhánh nào không",
+    "bot": "Xin lỗi, hiện HDBank chưa có chi nhánh tại Hải Phòng Có Chi Nhánh Nào Không.",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-12-13 15:36:49",
+    "user": "có chi nhánh nào ở hải phòng không",
+    "bot": "Xin lỗi, hiện HDBank chưa có chi nhánh tại Hải Phòng Không.",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-12-13 15:38:17",
+    "user": "Thông tin chi nhánh HDBank tại Hải Phòng",
+    "bot": "Xin lỗi, hiện HDBank chưa có chi nhánh tại Hải Phòng.",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-12-13 15:49:37",
+    "user": "tôi không đăng nhập được",
+    "bot": "Xin lỗi, thông tin mà bạn cần tìm kiếm nằm ngoài khả năng hỗ trợ của mình. Bạn có muốn mình tư vấn về vấn đề khác không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-12-13 15:49:50",
+    "user": "tôi đăng nhập không được",
+    "bot": "Bạn thử kiểm tra lại kết nối mạng hoặc khởi động lại ứng dụng. Nếu vẫn không được, gọi tổng đài 1900 6060 để được hỗ trợ.",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-12-13 15:51:34",
+    "user": "Giờ làm việc của HDBank",
+    "bot": "HDBank làm việc từ thứ Hai đến thứ Sáu, sáng 8h00 - 11h30, chiều 13h00 - 17h00. Một số chi nhánh mở cửa sáng thứ Bảy đến 11h30.",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-12-13 15:53:53",
+    "user": "Chuyển tiền quốc tế như nào",
+    "bot": "Bạn có thể chuyển tiền trong và ngoài hệ thống HDBank qua app hoặc tại quầy giao dịch.",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-12-13 15:54:37",
+    "user": "Chuyển tiền như nào vậy em",
+    "bot": "Dạ, để vay tiền tại HDBank thì rất đơn giản ạ.\nBên mình có vài hình thức vay phổ biến:\nNếu bạn vay tín chấp, thì không cần tài sản đảm bảo, chỉ cần chứng minh thu nhập thôi, thời gian duyệt hồ sơ khoảng 1 ngày làm việc.\nCòn nếu bạn vay thế chấp, ví dụ vay mua nhà hoặc mua xe, thì lãi suất sẽ thấp hơn và thời hạn vay có thể lên tới vài chục năm.\nBạn có thể đăng ký trực tiếp trên website hdbank.com.vn, hoặc ghé chi nhánh gần nhất, nhân viên bên mình sẽ hỗ trợ chi tiết cho bạn luôn.\nNgoài ra, nếu bạn muốn được tư vấn nhanh, có thể gọi 1900 6060, sẽ có chuyên viên tư vấn cụ thể về hồ sơ và mức vay phù hợp với bạn nhé.",
+    "intent": "borrow_guide"
+  },
+  {
+    "timestamp": "2025-12-13 15:54:50",
+    "user": "Anh muốn chuyển tiền thì như nào",
+    "bot": "Dạ, để vay tiền tại HDBank thì rất đơn giản ạ.\nBên mình có vài hình thức vay phổ biến:\nNếu bạn vay tín chấp, thì không cần tài sản đảm bảo, chỉ cần chứng minh thu nhập thôi, thời gian duyệt hồ sơ khoảng 1 ngày làm việc.\nCòn nếu bạn vay thế chấp, ví dụ vay mua nhà hoặc mua xe, thì lãi suất sẽ thấp hơn và thời hạn vay có thể lên tới vài chục năm.\nBạn có thể đăng ký trực tiếp trên website hdbank.com.vn, hoặc ghé chi nhánh gần nhất, nhân viên bên mình sẽ hỗ trợ chi tiết cho bạn luôn.\nNgoài ra, nếu bạn muốn được tư vấn nhanh, có thể gọi 1900 6060, sẽ có chuyên viên tư vấn cụ thể về hồ sơ và mức vay phù hợp với bạn nhé.",
+    "intent": "borrow_guide"
+  },
+  {
+    "timestamp": "2025-12-13 15:55:08",
+    "user": "Vay mua nhà",
+    "bot": "💰 <b>Lãi suất hiện tại:</b><br><br>📌 <b>Lãi suất tiết kiệm bao gồm:</b><br>- 1 tháng: 3.2%<br>- 3 tháng: 3.8%<br>- 6 tháng: 4.8%<br>- 12 tháng: 5.5%<br>- 24 tháng: 5.8%<br><br>📌 <b>Lãi suất vay bao gồm:</b><br>- tiêu dùng: 9.5%<br>- mua nhà: 8.7%<br>- mua xe: 9.2%<br><br>ℹ️ <b>Ghi chú:</b> Dữ liệu mang tính minh họa, có thể thay đổi tùy thời điểm.",
+    "intent": "tra_cuu_lai_suat"
+  },
+  {
+    "timestamp": "2025-12-13 15:55:20",
+    "user": "Anh muốn vay mua nhà",
+    "bot": "💰 <b>Lãi suất hiện tại:</b><br><br>📌 <b>Lãi suất tiết kiệm bao gồm:</b><br>- 1 tháng: 3.2%<br>- 3 tháng: 3.8%<br>- 6 tháng: 4.8%<br>- 12 tháng: 5.5%<br>- 24 tháng: 5.8%<br><br>📌 <b>Lãi suất vay bao gồm:</b><br>- tiêu dùng: 9.5%<br>- mua nhà: 8.7%<br>- mua xe: 9.2%<br><br>ℹ️ <b>Ghi chú:</b> Dữ liệu mang tính minh họa, có thể thay đổi tùy thời điểm.",
+    "intent": "tra_cuu_lai_suat"
+  },
+  {
+    "timestamp": "2025-12-13 15:55:50",
+    "user": "Gửi tiết kiệm",
+    "bot": "💰 <b>Lãi suất hiện tại:</b><br><br>📌 <b>Lãi suất tiết kiệm bao gồm:</b><br>- 1 tháng: 3.2%<br>- 3 tháng: 3.8%<br>- 6 tháng: 4.8%<br>- 12 tháng: 5.5%<br>- 24 tháng: 5.8%<br><br>📌 <b>Lãi suất vay bao gồm:</b><br>- tiêu dùng: 9.5%<br>- mua nhà: 8.7%<br>- mua xe: 9.2%<br><br>ℹ️ <b>Ghi chú:</b> Dữ liệu mang tính minh họa, có thể thay đổi tùy thời điểm.",
+    "intent": "tra_cuu_lai_suat"
+  },
+  {
+    "timestamp": "2025-12-13 15:56:26",
+    "user": "đăng ký tài khoản",
+    "bot": "Bạn có thể mở tài khoản HDBank trực tuyến qua ứng dụng hoặc đến chi nhánh gần nhất để được hỗ trợ mở tài khoản.",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-12-13 16:06:02",
+    "user": "gửi tiền hdbank có an toàn không",
+    "bot": "HDBank là ngân hàng thương mại cổ phần được Ngân hàng Nhà nước Việt Nam cấp phép và quản lý hoạt động.\nTiền gửi của khách hàng được Bảo hiểm Tiền gửi Việt Nam bảo vệ theo quy định của pháp luật.\nNgoài ra, HDBank áp dụng nhiều biện pháp bảo mật như:\nXác thực OTP khi giao dịch\nMã hóa dữ liệu khách hàng\nGiám sát giao dịch bất thường\nBạn có thể yên tâm khi gửi tiền và sử dụng dịch vụ tại HDBank.",
+    "intent": "trust_safety"
+  },
+  {
+    "timestamp": "2025-12-13 16:06:39",
+    "user": "gửi tiền hdbank có an toàn không\\",
+    "bot": "HDBank là ngân hàng thương mại cổ phần được Ngân hàng Nhà nước Việt Nam cấp phép và quản lý hoạt động.\nTiền gửi của khách hàng được Bảo hiểm Tiền gửi Việt Nam bảo vệ theo quy định của pháp luật.\nNgoài ra, HDBank áp dụng nhiều biện pháp bảo mật như:\nXác thực OTP khi giao dịch,\nMã hóa dữ liệu khách hàng,\nGiám sát giao dịch bất thường.\nBạn có thể yên tâm khi gửi tiền và sử dụng dịch vụ tại HDBank.",
+    "intent": "trust_safety"
+  },
+  {
+    "timestamp": "2025-12-13 16:58:36",
+    "user": "Tôi muốn gửi tiết kiệm",
+    "bot": "HDBank hiện cung cấp nhiều hình thức gửi tiết kiệm như:\nTiết kiệm có kỳ hạn,\nTiết kiệm online,\nTiết kiệm linh hoạt.\nKhách hàng có thể lựa chọn kỳ hạn phù hợp từ 1 tháng đến 36 tháng với lãi suất cạnh tranh theo từng thời điểm.\nViệc gửi tiết kiệm được thực hiện an toàn, tuân thủ quy định của Ngân hàng Nhà nước và được bảo hiểm tiền gửi theo pháp luật.\nBạn muốn tìm hiểu lãi suất, kỳ hạn hay cách đăng ký gửi tiết kiệm không?",
+    "intent": "saving_money"
+  },
+  {
+    "timestamp": "2025-12-14 08:44:44",
+    "user": "hi",
+    "bot": "e-HDBie rất vui khi nhận được lời chào từ bạn.\nMình có thể hỗ trợ bạn tra cứu thông tin, tư vấn sản phẩm hoặc giải đáp thắc mắc về dịch vụ HDBank.\nBạn đang quan tâm đến nội dung nào để mình hỗ trợ ngay nhé?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-12-14 08:45:02",
+    "user": "có chi nhánh nào ở Hải Phòng không?",
+    "bot": "Xin lỗi, hiện HDBank chưa có chi nhánh tại Hải Phòng Không.",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-12-14 08:57:54",
+    "user": "hi",
+    "bot": "e-HDBie rất vui khi nhận được lời chào từ bạn.\nMình có thể hỗ trợ bạn tra cứu thông tin, tư vấn sản phẩm hoặc giải đáp thắc mắc về dịch vụ HDBank.\nBạn đang quan tâm đến nội dung nào để mình hỗ trợ ngay nhé?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-12-14 08:58:06",
+    "user": "có chi nhánh nào ở Hải Phòng không",
+    "bot": "Xin lỗi, hiện HDBank chưa có chi nhánh tại Hải Phòng.",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-12-14 08:59:12",
+    "user": "có chi nhánh nào ở hà nam ko",
+    "bot": "Xin lỗi, hiện HDBank chưa có chi nhánh tại Hà Nam.",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-12-14 09:00:35",
+    "user": "hdbank có những cơ sở nào",
+    "bot": "Xin lỗi, hiện HDBank chưa có chi nhánh tại Nào.",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-12-14 09:01:14",
+    "user": "hi",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-12-14 09:01:26",
+    "user": "hdbank có những cơ sở nào",
+    "bot": "Xin lỗi, hiện HDBank chưa có chi nhánh tại Nào.",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-12-14 09:08:31",
+    "user": "hdbank có những chi nhánh nào",
+    "bot": "Danh sách chi nhánh HDBank:\n\n=== TP.HCM ===\n- HDBank Nguyễn Đình Chiểu (25 Nguyễn Đình Chiểu, Quận 1, TP.HCM) – 028 3829 1990\n- HDBank Tân Bình (306 Trường Chinh, Quận Tân Bình, TP.HCM) – 028 3810 2222\n\n=== Hà Nội ===\n- HDBank Hai Bà Trưng (204 Hai Bà Trưng, Quận Hoàn Kiếm, Hà Nội) – 024 3945 6789\n- HDBank Cầu Giấy (55 Cầu Giấy, Quận Cầu Giấy, Hà Nội) – 024 3767 5566",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-12-14 09:15:20",
+    "user": "chi nhánh tại Hà Nội",
+    "bot": "Chi nhánh tại Hà Nội:\n\n🏦 HDBank Hai Bà Trưng\n 204 Hai Bà Trưng, Quận Hoàn Kiếm, Hà Nội\n 024 3945 6789\n\n🏦 HDBank Cầu Giấy\n 55 Cầu Giấy, Quận Cầu Giấy, Hà Nội\n 024 3767 5566",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-12-14 09:15:35",
+    "user": "chi nhánh tại Hà Nội",
+    "bot": "Chi nhánh tại Hà Nội:\n\n HDBank Hai Bà Trưng\n 204 Hai Bà Trưng, Quận Hoàn Kiếm, Hà Nội\n 024 3945 6789\n\n HDBank Cầu Giấy\n 55 Cầu Giấy, Quận Cầu Giấy, Hà Nội\n 024 3767 5566",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-12-14 09:22:36",
+    "user": "hi",
+    "bot": "e-HDBie rất vui khi nhận được lời chào từ bạn.\nMình có thể hỗ trợ bạn tra cứu thông tin, tư vấn sản phẩm hoặc giải đáp thắc mắc về dịch vụ HDBank.\nBạn đang quan tâm đến nội dung nào để mình hỗ trợ ngay nhé?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-12-14 09:22:46",
+    "user": "có chi nhánh nào ở hà nội không",
+    "bot": "📍 Chi nhánh tại Hà Nội:\n\n• HDBank Hai Bà Trưng\n  - Địa chỉ: 204 Hai Bà Trưng, Quận Hoàn Kiếm, Hà Nội\n  - Điện thoại: 024 3945 6789\n\n• HDBank Cầu Giấy\n  - Địa chỉ: 55 Cầu Giấy, Quận Cầu Giấy, Hà Nội\n  - Điện thoại: 024 3767 5566",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-12-14 09:26:39",
+    "user": "hi",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-12-14 09:26:48",
+    "user": "có chi nhánh nào ở hà nội không",
+    "bot": "📍 <b>Chi nhánh tại Hà Nội:</b><br><br>📌 <b>HDBank Hai Bà Trưng</b><br>- Địa chỉ: 204 Hai Bà Trưng, Quận Hoàn Kiếm, Hà Nội<br>- Điện thoại: 024 3945 6789<br><br>📌 <b>HDBank Cầu Giấy</b><br>- Địa chỉ: 55 Cầu Giấy, Quận Cầu Giấy, Hà Nội<br>- Điện thoại: 024 3767 5566<br><br>",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-12-14 09:27:13",
+    "user": "có chi nhánh nào tại hà nội không",
+    "bot": "<b>Chi nhánh tại Hà Nội:</b><br><br> <b>HDBank Hai Bà Trưng</b><br>- Địa chỉ: 204 Hai Bà Trưng, Quận Hoàn Kiếm, Hà Nội<br>- Điện thoại: 024 3945 6789<br><br> <b>HDBank Cầu Giấy</b><br>- Địa chỉ: 55 Cầu Giấy, Quận Cầu Giấy, Hà Nội<br>- Điện thoại: 024 3767 5566<br><br>",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-12-14 09:36:35",
+    "user": "hi",
+    "bot": "e-HDBie rất vui khi nhận được lời chào từ bạn.\nMình có thể hỗ trợ bạn tra cứu thông tin, tư vấn sản phẩm hoặc giải đáp thắc mắc về dịch vụ HDBank.\nBạn đang quan tâm đến nội dung nào để mình hỗ trợ ngay nhé?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-12-14 09:36:47",
+    "user": "hdbank có những chi nhánh nào",
+    "bot": "<b>Danh sách chi nhánh HDBank:</b><br><br> <b>TP.HCM</b><br>- <b>HDBank Nguyễn Đình Chiểu</b><br>&nbsp;&nbsp;• Địa chỉ: 25 Nguyễn Đình Chiểu, Quận 1, TP.HCM<br>&nbsp;&nbsp;• Điện thoại: 028 3829 1990<br>- <b>HDBank Tân Bình</b><br>&nbsp;&nbsp;• Địa chỉ: 306 Trường Chinh, Quận Tân Bình, TP.HCM<br>&nbsp;&nbsp;• Điện thoại: 028 3810 2222<br><br>",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-12-14 09:37:30",
+    "user": "có những chi nhánh nào",
+    "bot": "<b>Danh sách chi nhánh HDBank:</b><br><br> <b>TP.HCM</b><br>- <b>HDBank Nguyễn Đình Chiểu</b><br>&nbsp;&nbsp;• Địa chỉ: 25 Nguyễn Đình Chiểu, Quận 1, TP.HCM<br>&nbsp;&nbsp;• Điện thoại: 028 3829 1990<br>- <b>HDBank Tân Bình</b><br>&nbsp;&nbsp;• Địa chỉ: 306 Trường Chinh, Quận Tân Bình, TP.HCM<br>&nbsp;&nbsp;• Điện thoại: 028 3810 2222<br><br>",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-12-14 09:40:17",
+    "user": "hi",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-12-14 09:40:25",
+    "user": "có những chi nhánh nào",
+    "bot": "<b>Danh sách chi nhánh HDBank:</b><br><br> <b>TP.HCM</b><br>- <b>HDBank Nguyễn Đình Chiểu</b><br>&nbsp;&nbsp;• Địa chỉ: 25 Nguyễn Đình Chiểu, Quận 1, TP.HCM<br>&nbsp;&nbsp;• Điện thoại: 028 3829 1990<br>- <b>HDBank Tân Bình</b><br>&nbsp;&nbsp;• Địa chỉ: 306 Trường Chinh, Quận Tân Bình, TP.HCM<br>&nbsp;&nbsp;• Điện thoại: 028 3810 2222<br><br>",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-12-14 09:42:38",
+    "user": "hi",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-12-14 09:42:45",
+    "user": "có những chi nhánh nào",
+    "bot": "<b>Danh sách chi nhánh HDBank:</b><br><br> <b>TP.HCM</b><br>- <b>HDBank Nguyễn Đình Chiểu</b><br>&nbsp;&nbsp;• Địa chỉ: 25 Nguyễn Đình Chiểu, Quận 1, TP.HCM<br>&nbsp;&nbsp;• Điện thoại: 028 3829 1990<br>- <b>HDBank Tân Bình</b><br>&nbsp;&nbsp;• Địa chỉ: 306 Trường Chinh, Quận Tân Bình, TP.HCM<br>&nbsp;&nbsp;• Điện thoại: 028 3810 2222<br><br>",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-12-14 09:47:41",
+    "user": "hi",
+    "bot": "e-HDBie rất vui khi nhận được lời chào từ bạn.\nMình có thể hỗ trợ bạn tra cứu thông tin, tư vấn sản phẩm hoặc giải đáp thắc mắc về dịch vụ HDBank.\nBạn đang quan tâm đến nội dung nào để mình hỗ trợ ngay nhé?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-12-14 09:47:51",
+    "user": "có những chi nhánh nào",
+    "bot": "<b>Danh sách chi nhánh HDBank:</b><br><br> <b>TP.HCM</b><br>- <b>HDBank Nguyễn Đình Chiểu</b><br>&nbsp;&nbsp;• Địa chỉ: 25 Nguyễn Đình Chiểu, Quận 1, TP.HCM<br>&nbsp;&nbsp;• Điện thoại: 028 3829 1990<br>- <b>HDBank Tân Bình</b><br>&nbsp;&nbsp;• Địa chỉ: 306 Trường Chinh, Quận Tân Bình, TP.HCM<br>&nbsp;&nbsp;• Điện thoại: 028 3810 2222<br><br> <b>Hà Nội</b><br>- <b>HDBank Hai Bà Trưng</b><br>&nbsp;&nbsp;• Địa chỉ: 204 Hai Bà Trưng, Quận Hoàn Kiếm, Hà Nội<br>&nbsp;&nbsp;• Điện thoại: 024 3945 6789<br>- <b>HDBank Cầu Giấy</b><br>&nbsp;&nbsp;• Địa chỉ: 55 Cầu Giấy, Quận Cầu Giấy, Hà Nội<br>&nbsp;&nbsp;• Điện thoại: 024 3767 5566<br><br>",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-12-14 09:51:28",
+    "user": "ở hà nội có chi nhánh nào",
+    "bot": "<b>Chi nhánh tại Hà Nội:</b><br><br> <b>HDBank Hai Bà Trưng</b><br>- Địa chỉ: 204 Hai Bà Trưng, Quận Hoàn Kiếm, Hà Nội<br>- Điện thoại: 024 3945 6789<br><br> <b>HDBank Cầu Giấy</b><br>- Địa chỉ: 55 Cầu Giấy, Quận Cầu Giấy, Hà Nội<br>- Điện thoại: 024 3767 5566<br><br>",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-12-14 10:06:18",
+    "user": "có những chi nhánh nào",
+    "bot": "<b>Danh sách chi nhánh HDBank:</b><br><br> <b>TP.HCM</b><br>- <b>HDBank Nguyễn Đình Chiểu</b><br>&nbsp;&nbsp;• Địa chỉ: 25 Nguyễn Đình Chiểu, Quận 1, TP.HCM<br>&nbsp;&nbsp;• Điện thoại: 028 3829 1990<br>- <b>HDBank Tân Bình</b><br>&nbsp;&nbsp;• Địa chỉ: 306 Trường Chinh, Quận Tân Bình, TP.HCM<br>&nbsp;&nbsp;• Điện thoại: 028 3810 2222<br><br> <b>Hà Nội</b><br>- <b>HDBank Hai Bà Trưng</b><br>&nbsp;&nbsp;• Địa chỉ: 204 Hai Bà Trưng, Quận Hoàn Kiếm, Hà Nội<br>&nbsp;&nbsp;• Điện thoại: 024 3945 6789<br>- <b>HDBank Cầu Giấy</b><br>&nbsp;&nbsp;• Địa chỉ: 55 Cầu Giấy, Quận Cầu Giấy, Hà Nội<br>&nbsp;&nbsp;• Điện thoại: 024 3767 5566<br><br>",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-12-14 11:21:58",
+    "user": "ở hà nội có hdbank không",
+    "bot": "Xin lỗi, thông tin mà bạn cần tìm kiếm nằm ngoài khả năng hỗ trợ của mình. Bạn có muốn mình tư vấn về vấn đề khác không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-12-14 11:22:17",
+    "user": "ở hà nội có chi nhánh của hdbank không",
+    "bot": "<b>Chi nhánh tại Hà Nội:</b><br><br> <b>HDBank Hai Bà Trưng</b><br>- Địa chỉ: 204 Hai Bà Trưng, Quận Hoàn Kiếm, Hà Nội<br>- Điện thoại: 024 3945 6789<br><br> <b>HDBank Cầu Giấy</b><br>- Địa chỉ: 55 Cầu Giấy, Quận Cầu Giấy, Hà Nội<br>- Điện thoại: 024 3767 5566<br><br>",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-12-14 11:22:41",
+    "user": "hà nội có chi nhánh của hdbank không",
+    "bot": "<b>Chi nhánh tại Hà Nội:</b><br><br> <b>HDBank Hai Bà Trưng</b><br>- Địa chỉ: 204 Hai Bà Trưng, Quận Hoàn Kiếm, Hà Nội<br>- Điện thoại: 024 3945 6789<br><br> <b>HDBank Cầu Giấy</b><br>- Địa chỉ: 55 Cầu Giấy, Quận Cầu Giấy, Hà Nội<br>- Điện thoại: 024 3767 5566<br><br>",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-12-14 11:27:04",
+    "user": "có những chi nhánh nào",
+    "bot": "<b>Danh sách chi nhánh HDBank:</b><br><br> <b>TP.HCM</b><br>- <b>HDBank Nguyễn Đình Chiểu</b><br>&nbsp;&nbsp;• Địa chỉ: 25 Nguyễn Đình Chiểu, Quận 1, TP.HCM<br>&nbsp;&nbsp;• Điện thoại: 028 3829 1990<br>- <b>HDBank Tân Bình</b><br>&nbsp;&nbsp;• Địa chỉ: 306 Trường Chinh, Quận Tân Bình, TP.HCM<br>&nbsp;&nbsp;• Điện thoại: 028 3810 2222<br><br> <b>Hà Nội</b><br>- <b>HDBank Hai Bà Trưng</b><br>&nbsp;&nbsp;• Địa chỉ: 204 Hai Bà Trưng, Quận Hoàn Kiếm, Hà Nội<br>&nbsp;&nbsp;• Điện thoại: 024 3945 6789<br>- <b>HDBank Cầu Giấy</b><br>&nbsp;&nbsp;• Địa chỉ: 55 Cầu Giấy, Quận Cầu Giấy, Hà Nội<br>&nbsp;&nbsp;• Điện thoại: 024 3767 5566<br><br>",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-12-14 11:34:22",
+    "user": "có những chi nhánh nào",
+    "bot": "<b>Danh sách chi nhánh HDBank:</b><br><br> <b>TP.HCM</b><br>- <b>HDBank Nguyễn Đình Chiểu</b><br>&nbsp;&nbsp;• Địa chỉ: 25 Nguyễn Đình Chiểu, Quận 1, TP.HCM<br>&nbsp;&nbsp;• Điện thoại: 028 3829 1990<br>- <b>HDBank Tân Bình</b><br>&nbsp;&nbsp;• Địa chỉ: 306 Trường Chinh, Quận Tân Bình, TP.HCM<br>&nbsp;&nbsp;• Điện thoại: 028 3810 2222<br><br> <b>Hà Nội</b><br>- <b>HDBank Hai Bà Trưng</b><br>&nbsp;&nbsp;• Địa chỉ: 204 Hai Bà Trưng, Quận Hoàn Kiếm, Hà Nội<br>&nbsp;&nbsp;• Điện thoại: 024 3945 6789<br>- <b>HDBank Cầu Giấy</b><br>&nbsp;&nbsp;• Địa chỉ: 55 Cầu Giấy, Quận Cầu Giấy, Hà Nội<br>&nbsp;&nbsp;• Điện thoại: 024 3767 5566<br><br>",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-12-14 11:34:33",
+    "user": "hi",
+    "bot": "Cảm ơn bạn đã gửi lời chào.\nMình là e-HDBie, trợ lý ảo của HDBank.\nBạn cần mình hỗ trợ về thông tin tài khoản, vay vốn, hay ưu đãi hôm nay ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-12-14 11:34:43",
+    "user": "có những chi nhánh nào",
+    "bot": "<b>Danh sách chi nhánh HDBank:</b><br><br> <b>TP.HCM</b><br>- <b>HDBank Nguyễn Đình Chiểu</b><br>&nbsp;&nbsp;• Địa chỉ: 25 Nguyễn Đình Chiểu, Quận 1, TP.HCM<br>&nbsp;&nbsp;• Điện thoại: 028 3829 1990<br>- <b>HDBank Tân Bình</b><br>&nbsp;&nbsp;• Địa chỉ: 306 Trường Chinh, Quận Tân Bình, TP.HCM<br>&nbsp;&nbsp;• Điện thoại: 028 3810 2222<br><br> <b>Hà Nội</b><br>- <b>HDBank Hai Bà Trưng</b><br>&nbsp;&nbsp;• Địa chỉ: 204 Hai Bà Trưng, Quận Hoàn Kiếm, Hà Nội<br>&nbsp;&nbsp;• Điện thoại: 024 3945 6789<br>- <b>HDBank Cầu Giấy</b><br>&nbsp;&nbsp;• Địa chỉ: 55 Cầu Giấy, Quận Cầu Giấy, Hà Nội<br>&nbsp;&nbsp;• Điện thoại: 024 3767 5566<br><br>",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-12-14 11:35:53",
+    "user": "hi",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-12-14 11:36:01",
+    "user": "có những chi nhánh nào",
+    "bot": "<b>Danh sách chi nhánh HDBank:</b><br><br> <b>TP.HCM</b><br>- <b>HDBank Nguyễn Đình Chiểu</b><br>&nbsp;&nbsp;• Địa chỉ: 25 Nguyễn Đình Chiểu, Quận 1, TP.HCM<br>&nbsp;&nbsp;• Điện thoại: 028 3829 1990<br>- <b>HDBank Tân Bình</b><br>&nbsp;&nbsp;• Địa chỉ: 306 Trường Chinh, Quận Tân Bình, TP.HCM<br>&nbsp;&nbsp;• Điện thoại: 028 3810 2222<br><br> <b>Hà Nội</b><br>- <b>HDBank Hai Bà Trưng</b><br>&nbsp;&nbsp;• Địa chỉ: 204 Hai Bà Trưng, Quận Hoàn Kiếm, Hà Nội<br>&nbsp;&nbsp;• Điện thoại: 024 3945 6789<br>- <b>HDBank Cầu Giấy</b><br>&nbsp;&nbsp;• Địa chỉ: 55 Cầu Giấy, Quận Cầu Giấy, Hà Nội<br>&nbsp;&nbsp;• Điện thoại: 024 3767 5566<br><br> <b>Đà Nẵng</b><br>- <b>HDBank Đà Nẵng</b><br>&nbsp;&nbsp;• Địa chỉ: 74–76–78 Chi Lăng, Quận Hải Châu, Đà Nẵng<br>&nbsp;&nbsp;• Điện thoại: 0236 3822 555<br>- <b>HDBank Nguyễn Văn Linh</b><br>&nbsp;&nbsp;• Địa chỉ: 255 Nguyễn Văn Linh, Quận Thanh Khê, Đà Nẵng<br>&nbsp;&nbsp;• Điện thoại: 0236 3651 888<br><br>",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-12-14 11:36:40",
+    "user": "đà nẵng có chi nhánh nào",
+    "bot": "<b>Chi nhánh tại Đà Nẵng:</b><br><br> <b>HDBank Đà Nẵng</b><br>- Địa chỉ: 74–76–78 Chi Lăng, Quận Hải Châu, Đà Nẵng<br>- Điện thoại: 0236 3822 555<br><br> <b>HDBank Nguyễn Văn Linh</b><br>- Địa chỉ: 255 Nguyễn Văn Linh, Quận Thanh Khê, Đà Nẵng<br>- Điện thoại: 0236 3651 888<br><br>",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-12-14 11:38:23",
+    "user": "có những ưu đãi nào",
+    "bot": "Hôm nay (14/12/2025) HDBank có ưu đãi Lãi suất tiết kiệm tăng thêm 0.2%. Bạn đã tham khảo ưu đãi cho riêng mình chưa ạ?",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-12-14 11:38:31",
+    "user": "lãi suất vay tiền",
+    "bot": "💰 <b>Lãi suất hiện tại:</b><br><br>📌 <b>Lãi suất tiết kiệm bao gồm:</b><br>- 1 tháng: 3.2%<br>- 3 tháng: 3.8%<br>- 6 tháng: 4.8%<br>- 12 tháng: 5.5%<br>- 24 tháng: 5.8%<br><br>📌 <b>Lãi suất vay bao gồm:</b><br>- tiêu dùng: 9.5%<br>- mua nhà: 8.7%<br>- mua xe: 9.2%<br><br>ℹ️ <b>Ghi chú:</b> Dữ liệu mang tính minh họa, có thể thay đổi tùy thời điểm.",
+    "intent": "tra_cuu_lai_suat"
+  },
+  {
+    "timestamp": "2025-12-14 11:39:37",
+    "user": "lãi suất",
+    "bot": " <b>Lãi suất hiện tại:</b><br><br> <b>Lãi suất tiết kiệm bao gồm:</b><br>- 1 tháng: 3.2%<br>- 3 tháng: 3.8%<br>- 6 tháng: 4.8%<br>- 12 tháng: 5.5%<br>- 24 tháng: 5.8%<br><br> <b>Lãi suất vay bao gồm:</b><br>- tiêu dùng: 9.5%<br>- mua nhà: 8.7%<br>- mua xe: 9.2%<br><br>ℹ️ <b>Ghi chú:</b> Lãi suất có thể thay đổi tùy thời điểm.",
+    "intent": "tra_cuu_lai_suat"
+  },
+  {
+    "timestamp": "2025-12-14 11:41:04",
+    "user": "lãi suất",
+    "bot": " <b>Lãi suất hiện tại:</b><br><br> <b>Lãi suất tiết kiệm bao gồm:</b><br>- 1 tháng: 3.2%<br>- 3 tháng: 3.8%<br>- 6 tháng: 4.8%<br>- 12 tháng: 5.5%<br>- 24 tháng: 5.8%<br><br> <b>Lãi suất vay bao gồm:</b><br>- tiêu dùng: 9.5%<br>- mua nhà: 8.7%<br>- mua xe: 9.2%<br><br>ℹ️ <b>Ghi chú:</b> Lãi suất có thể thay đổi tùy thời điểm.",
+    "intent": "tra_cuu_lai_suat"
+  },
+  {
+    "timestamp": "2025-12-14 11:43:04",
+    "user": "lãi suất",
+    "bot": " <b>Lãi suất hiện tại:</b><br><br> <b>Lãi suất tiết kiệm bao gồm:</b><br>- 1 tháng: 3.2%<br>- 3 tháng: 3.8%<br>- 6 tháng: 4.8%<br>- 12 tháng: 5.5%<br>- 24 tháng: 5.8%<br><br> <b>Lãi suất vay bao gồm:</b><br>- tiêu dùng: 9.5%<br>- mua nhà: 8.7%<br>- mua xe: 9.2%<br><br>ℹ️ <b>Ghi chú:</b> Lãi suất có thể thay đổi tùy thời điểm.",
+    "intent": "tra_cuu_lai_suat"
+  },
+  {
+    "timestamp": "2025-12-14 11:43:35",
+    "user": "các chi nhánh",
+    "bot": "<b>Danh sách chi nhánh HDBank:</b><br><br> <b>TP.HCM</b><br>- <b>HDBank Nguyễn Đình Chiểu</b><br>&nbsp;&nbsp;• Địa chỉ: 25 Nguyễn Đình Chiểu, Quận 1, TP.HCM<br>&nbsp;&nbsp;• Điện thoại: 028 3829 1990<br>- <b>HDBank Tân Bình</b><br>&nbsp;&nbsp;• Địa chỉ: 306 Trường Chinh, Quận Tân Bình, TP.HCM<br>&nbsp;&nbsp;• Điện thoại: 028 3810 2222<br><br> <b>Hà Nội</b><br>- <b>HDBank Hai Bà Trưng</b><br>&nbsp;&nbsp;• Địa chỉ: 204 Hai Bà Trưng, Quận Hoàn Kiếm, Hà Nội<br>&nbsp;&nbsp;• Điện thoại: 024 3945 6789<br>- <b>HDBank Cầu Giấy</b><br>&nbsp;&nbsp;• Địa chỉ: 55 Cầu Giấy, Quận Cầu Giấy, Hà Nội<br>&nbsp;&nbsp;• Điện thoại: 024 3767 5566<br><br> <b>Đà Nẵng</b><br>- <b>HDBank Đà Nẵng</b><br>&nbsp;&nbsp;• Địa chỉ: 74–76–78 Chi Lăng, Quận Hải Châu, Đà Nẵng<br>&nbsp;&nbsp;• Điện thoại: 0236 3822 555<br>- <b>HDBank Nguyễn Văn Linh</b><br>&nbsp;&nbsp;• Địa chỉ: 255 Nguyễn Văn Linh, Quận Thanh Khê, Đà Nẵng<br>&nbsp;&nbsp;• Điện thoại: 0236 3651 888<br><br>",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-12-14 14:44:32",
+    "user": "Xin chào.",
+    "bot": "Cảm ơn bạn đã gửi lời chào.\nMình là e-HDBie, trợ lý ảo của HDBank.\nBạn cần mình hỗ trợ về thông tin tài khoản, vay vốn, hay ưu đãi hôm nay ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-12-14 14:44:52",
+    "user": "Có những chi nhánh nào?",
+    "bot": "<b>Danh sách chi nhánh HDBank:</b><br><br> <b>TP.HCM</b><br>- <b>HDBank Nguyễn Đình Chiểu</b><br>&nbsp;&nbsp;• Địa chỉ: 25 Nguyễn Đình Chiểu, Quận 1, TP.HCM<br>&nbsp;&nbsp;• Điện thoại: 028 3829 1990<br>- <b>HDBank Tân Bình</b><br>&nbsp;&nbsp;• Địa chỉ: 306 Trường Chinh, Quận Tân Bình, TP.HCM<br>&nbsp;&nbsp;• Điện thoại: 028 3810 2222<br><br> <b>Hà Nội</b><br>- <b>HDBank Hai Bà Trưng</b><br>&nbsp;&nbsp;• Địa chỉ: 204 Hai Bà Trưng, Quận Hoàn Kiếm, Hà Nội<br>&nbsp;&nbsp;• Điện thoại: 024 3945 6789<br>- <b>HDBank Cầu Giấy</b><br>&nbsp;&nbsp;• Địa chỉ: 55 Cầu Giấy, Quận Cầu Giấy, Hà Nội<br>&nbsp;&nbsp;• Điện thoại: 024 3767 5566<br><br> <b>Đà Nẵng</b><br>- <b>HDBank Đà Nẵng</b><br>&nbsp;&nbsp;• Địa chỉ: 74–76–78 Chi Lăng, Quận Hải Châu, Đà Nẵng<br>&nbsp;&nbsp;• Điện thoại: 0236 3822 555<br>- <b>HDBank Nguyễn Văn Linh</b><br>&nbsp;&nbsp;• Địa chỉ: 255 Nguyễn Văn Linh, Quận Thanh Khê, Đà Nẵng<br>&nbsp;&nbsp;• Điện thoại: 0236 3651 888<br><br>",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-12-14 14:52:18",
+    "user": "Xin chào.",
+    "bot": "Mình thấy bạn vừa gửi lời chào. \ne-HDBie có thể hỗ trợ bạn tra cứu thông tin, vay vốn, hoặc tìm hiểu ưu đãi HDBank.\nBạn muốn mình giúp gì trước ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-12-14 14:52:36",
+    "user": "Lãi suất như thế nào?",
+    "bot": "Xin lỗi, thông tin mà bạn cần tìm kiếm nằm ngoài khả năng hỗ trợ của mình. Bạn có muốn mình tư vấn về vấn đề khác không?",
+    "intent": "Default Fallback Intent"
+  },
+  {
+    "timestamp": "2025-12-14 14:52:50",
+    "user": "Lãi suất.",
+    "bot": " <b>Lãi suất hiện tại:</b><br><br> <b>Lãi suất tiết kiệm bao gồm:</b><br>- 1 tháng: 3.2%<br>- 3 tháng: 3.8%<br>- 6 tháng: 4.8%<br>- 12 tháng: 5.5%<br>- 24 tháng: 5.8%<br><br> <b>Lãi suất vay bao gồm:</b><br>- tiêu dùng: 9.5%<br>- mua nhà: 8.7%<br>- mua xe: 9.2%<br><br>ℹ️ <b>Ghi chú:</b> Lãi suất có thể thay đổi tùy thời điểm.",
+    "intent": "tra_cuu_lai_suat"
+  },
+  {
+    "timestamp": "2025-12-14 14:53:25",
+    "user": "Ở Hà Nội có những chi nhánh nào?",
+    "bot": "<b>Chi nhánh tại Hà Nội:</b><br><br> <b>HDBank Hai Bà Trưng</b><br>- Địa chỉ: 204 Hai Bà Trưng, Quận Hoàn Kiếm, Hà Nội<br>- Điện thoại: 024 3945 6789<br><br> <b>HDBank Cầu Giấy</b><br>- Địa chỉ: 55 Cầu Giấy, Quận Cầu Giấy, Hà Nội<br>- Điện thoại: 024 3767 5566<br><br>",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-12-14 14:55:28",
+    "user": "Lãi suất như thế nào?",
+    "bot": " <b>Lãi suất hiện tại:</b><br><br> <b>Lãi suất tiết kiệm bao gồm:</b><br>- 1 tháng: 3.2%<br>- 3 tháng: 3.8%<br>- 6 tháng: 4.8%<br>- 12 tháng: 5.5%<br>- 24 tháng: 5.8%<br><br> <b>Lãi suất vay bao gồm:</b><br>- tiêu dùng: 9.5%<br>- mua nhà: 8.7%<br>- mua xe: 9.2%<br><br>ℹ️ <b>Ghi chú:</b> Lãi suất có thể thay đổi tùy thời điểm.",
+    "intent": "tra_cuu_lai_suat"
+  },
+  {
+    "timestamp": "2025-12-15 09:57:34",
+    "user": "chatbot có thể làm gì",
+    "bot": "e-HDBie là hệ thống Chatbot và Voicebot của HDBank, giúp bạn tra cứu thông tin tài chính, các chương trình ưu đãi, lãi suất, danh sách chi nhánh và hỗ trợ các câu hỏi thường gặp. Bạn có thể chat trực tiếp hoặc ra lệnh bằng giọng nói, hệ thống sẽ phản hồi nhanh và chính xác.",
+    "intent": "bot_function"
+  },
+  {
+    "timestamp": "2025-12-15 09:57:52",
+    "user": "hi",
+    "bot": "Cảm ơn bạn đã gửi lời chào.\nMình là e-HDBie, trợ lý ảo của HDBank.\nBạn cần mình hỗ trợ về thông tin tài khoản, vay vốn, hay ưu đãi hôm nay ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-12-15 10:18:07",
+    "user": "lãi suất thế nào",
+    "bot": " <b>Lãi suất hiện tại:</b><br><br> <b>Lãi suất tiết kiệm bao gồm:</b><br>- 1 tháng: 3.2%<br>- 3 tháng: 3.8%<br>- 6 tháng: 4.8%<br>- 12 tháng: 5.5%<br>- 24 tháng: 5.8%<br><br> <b>Lãi suất vay bao gồm:</b><br>- tiêu dùng: 9.5%<br>- mua nhà: 8.7%<br>- mua xe: 9.2%<br><br>ℹ️ <b>Ghi chú:</b> Lãi suất có thể thay đổi tùy thời điểm.",
+    "intent": "tra_cuu_lai_suat"
+  },
+  {
+    "timestamp": "2025-12-15 10:53:20",
+    "user": "xin chào",
+    "bot": "Cảm ơn bạn đã gửi lời chào.\nMình là e-HDBie, trợ lý ảo của HDBank.\nBạn cần mình hỗ trợ về thông tin tài khoản, vay vốn, hay ưu đãi hôm nay ạ?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-12-15 10:53:47",
+    "user": "hôm nay có ưu đãi gì",
+    "bot": "Hôm nay (15/12/2025) HDBank có ưu đãi Hoàn tiền 5% khi thanh toán qua thẻ HDBank. Bạn đã tham khảo ưu đãi cho riêng mình chưa ạ?",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-12-15 10:54:23",
+    "user": "ngày mai có những ưu đãi gì",
+    "bot": "Ngày mai (16/12/2025) HDBank có ưu đãi: Giảm 10% khi mua sắm online qua HDBank Mobile App. Bạn đã tham khảo ưu đãi cho riêng mình chưa ạ?",
+    "intent": "ask_promotion"
+  },
+  {
+    "timestamp": "2025-12-15 10:54:38",
+    "user": "có những chi nhánh nào",
+    "bot": "<b>Danh sách chi nhánh HDBank:</b><br><br> <b>TP.HCM</b><br>- <b>HDBank Nguyễn Đình Chiểu</b><br>&nbsp;&nbsp;• Địa chỉ: 25 Nguyễn Đình Chiểu, Quận 1, TP.HCM<br>&nbsp;&nbsp;• Điện thoại: 028 3829 1990<br>- <b>HDBank Tân Bình</b><br>&nbsp;&nbsp;• Địa chỉ: 306 Trường Chinh, Quận Tân Bình, TP.HCM<br>&nbsp;&nbsp;• Điện thoại: 028 3810 2222<br><br> <b>Hà Nội</b><br>- <b>HDBank Hai Bà Trưng</b><br>&nbsp;&nbsp;• Địa chỉ: 204 Hai Bà Trưng, Quận Hoàn Kiếm, Hà Nội<br>&nbsp;&nbsp;• Điện thoại: 024 3945 6789<br>- <b>HDBank Cầu Giấy</b><br>&nbsp;&nbsp;• Địa chỉ: 55 Cầu Giấy, Quận Cầu Giấy, Hà Nội<br>&nbsp;&nbsp;• Điện thoại: 024 3767 5566<br><br> <b>Đà Nẵng</b><br>- <b>HDBank Đà Nẵng</b><br>&nbsp;&nbsp;• Địa chỉ: 74–76–78 Chi Lăng, Quận Hải Châu, Đà Nẵng<br>&nbsp;&nbsp;• Điện thoại: 0236 3822 555<br>- <b>HDBank Nguyễn Văn Linh</b><br>&nbsp;&nbsp;• Địa chỉ: 255 Nguyễn Văn Linh, Quận Thanh Khê, Đà Nẵng<br>&nbsp;&nbsp;• Điện thoại: 0236 3651 888<br><br>",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-12-15 10:55:00",
+    "user": "có những chi nhánh nào ở Hà Nội",
+    "bot": "<b>Chi nhánh tại Hà Nội:</b><br><br> <b>HDBank Hai Bà Trưng</b><br>- Địa chỉ: 204 Hai Bà Trưng, Quận Hoàn Kiếm, Hà Nội<br>- Điện thoại: 024 3945 6789<br><br> <b>HDBank Cầu Giấy</b><br>- Địa chỉ: 55 Cầu Giấy, Quận Cầu Giấy, Hà Nội<br>- Điện thoại: 024 3767 5566<br><br>",
+    "intent": "chi_nhanh"
+  },
+  {
+    "timestamp": "2025-12-15 10:55:56",
+    "user": "Xin chào.",
+    "bot": "e-HDBie rất vui khi nhận được lời chào từ bạn.\nMình có thể hỗ trợ bạn tra cứu thông tin, tư vấn sản phẩm hoặc giải đáp thắc mắc về dịch vụ HDBank.\nBạn đang quan tâm đến nội dung nào để mình hỗ trợ ngay nhé?",
+    "intent": "chao_hoi"
+  },
+  {
+    "timestamp": "2025-12-15 11:00:54",
+    "user": "lãi suất",
+    "bot": " <b>Lãi suất hiện tại:</b><br><br> <b>Lãi suất tiết kiệm bao gồm:</b><br>- 1 tháng: 3.2%<br>- 3 tháng: 3.8%<br>- 6 tháng: 4.8%<br>- 12 tháng: 5.5%<br>- 24 tháng: 5.8%<br><br> <b>Lãi suất vay bao gồm:</b><br>- tiêu dùng: 9.5%<br>- mua nhà: 8.7%<br>- mua xe: 9.2%<br><br>ℹ️ <b>Ghi chú:</b> Lãi suất có thể thay đổi tùy thời điểm.",
+    "intent": "tra_cuu_lai_suat"
+  },
+  {
+    "timestamp": "2025-12-15 11:07:14",
+    "user": "lãi suất năm 2026",
+    "bot": " <b>Lãi suất hiện tại:</b><br><br> <b>Lãi suất tiết kiệm bao gồm:</b><br>- 1 tháng: 3.2%<br>- 3 tháng: 3.8%<br>- 6 tháng: 4.8%<br>- 12 tháng: 5.5%<br>- 24 tháng: 5.8%<br><br> <b>Lãi suất vay bao gồm:</b><br>- tiêu dùng: 9.5%<br>- mua nhà: 8.7%<br>- mua xe: 9.2%<br><br>ℹ️ <b>Ghi chú:</b> Lãi suất có thể thay đổi tùy thời điểm.",
+    "intent": "tra_cuu_lai_suat"
+  }
+]
